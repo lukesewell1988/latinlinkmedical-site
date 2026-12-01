@@ -31,7 +31,7 @@ v6 (26 Nov 2026): Insights / News section added, site finished for publish on la
 - New pages: /insights/ (index + newsletter sign-up) and first article
   /insights/latam-clinical-trial-regulatory-translation-pitfalls/ on COFEPRIS, ANVISA and INVIMA
   clinical-trial and regulatory translation pitfalls.
-- Newsletter form uses the same mailto pattern as the quote form (no backend, no trackers).
+- Newsletter form uses the same mailto pattern as the quote form (no backend). The site uses cookie-free GoatCounter analytics.
 - Nav: Insights replaces FAQ in the top bar (FAQ remains on the home page and in the footer).
 - SEO: article Open Graph tags, Blog / BlogPosting / BreadcrumbList JSON-LD, sitemap, llms.txt updates.
 - Canonical output folder remains /workspace/latinlink/site/ (Jost, matching latinlink.com).
