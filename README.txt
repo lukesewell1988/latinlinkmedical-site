@@ -36,3 +36,8 @@ v6 (26 Nov 2026): Insights / News section added, site finished for publish on la
 - SEO: article Open Graph tags, Blog / BlogPosting / BreadcrumbList JSON-LD, sitemap, llms.txt updates.
 - Canonical output folder remains /workspace/latinlink/site/ (Jost, matching latinlink.com).
   site_v4_fraunces/ is a typography backup only. Rebuild with: python3 /workspace/latinlink/site_src/build.py
+
+Design refresh (2 Dec 2026)
+- Single stylesheet (assets/site.css) built on CSS variables; dark mode via prefers-color-scheme plus a header toggle (choice kept in localStorage key "ll-theme").
+- Fonts: Jost (headings) and Inter (body), both self-hosted. Photos: see assets/img/PHOTO-SOURCES.txt.
+- Rollback: tag backup-pre-redesign-2026-12-02 (branch backup/pre-redesign-2026-12-02).

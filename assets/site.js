@@ -144,4 +144,44 @@
       if (nstatus) nstatus.textContent = 'Your email app should now open with the request filled in. Press send to join the briefing. If nothing opened, email projects@latinlink.com directly.';
     });
   }
+
+  /* Theme toggle: follows the system setting until the visitor chooses; the choice is remembered in localStorage. */
+  var root = d.documentElement, tt = d.querySelector('.theme-t');
+  function applyTheme(mode, save) {
+    root.setAttribute('data-theme', mode);
+    if (save) { try { localStorage.setItem('ll-theme', mode); } catch (e) {} }
+    if (tt) {
+      tt.setAttribute('aria-pressed', String(mode === 'dark'));
+      tt.setAttribute('aria-label', mode === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+  }
+  if (tt) {
+    applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', false);
+    tt.addEventListener('click', function () { applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true); });
+    if (window.matchMedia) {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      var follow = function (e) { var s = null; try { s = localStorage.getItem('ll-theme'); } catch (x) {} if (s !== 'light' && s !== 'dark') applyTheme(e.matches ? 'dark' : 'light', false); };
+      if (mq.addEventListener) mq.addEventListener('change', follow);
+    }
+  }
+
+  /* Services carousel: swipe on touch, click-and-drag with a mouse (only scrolls when the cards overflow, i.e. below 980px). */
+  var track = d.querySelector('.scards');
+  if (track && window.PointerEvent) {
+    var down = false, moved = false, sx = 0, sl = 0;
+    track.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0 || track.scrollWidth <= track.clientWidth) return;
+      down = true; moved = false; sx = e.clientX; sl = track.scrollLeft;
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!down) return;
+      var dx = e.clientX - sx;
+      if (!moved && Math.abs(dx) > 5) { moved = true; track.classList.add('dragging'); }
+      if (moved) track.scrollLeft = sl - dx;
+    });
+    function endDrag() { if (!down) return; down = false; track.classList.remove('dragging'); }
+    window.addEventListener('pointerup', endDrag);
+    window.addEventListener('pointercancel', endDrag);
+    track.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  }
 })();

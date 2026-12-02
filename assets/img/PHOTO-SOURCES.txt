@@ -1,0 +1,8 @@
+Photo sources (all free to use, no attribution required)
+
+lab-microscope.*   Pexels, photo 8442104 by Pavel Danilyuk, https://www.pexels.com/photo/woman-in-white-protective-suit-using-white-and-black-machine-8442104/  (Pexels License)
+bench-microscope.* Pexels, photo 4031654 by Edward Jenner, https://www.pexels.com/photo/close-up-shot-of-a-scientist-using-a-microscope-4031654/  (Pexels License)
+hero / band / lab-crop: existing site photography, unchanged.
+
+These are stock photographs of laboratory work. They are not Latin Link staff and are not presented as such.
+Fonts: Jost (headings, existing, SIL OFL) and Inter (body, SIL OFL, see assets/fonts/INTER-OFL-LICENSE.txt), both self-hosted.
