@@ -270,13 +270,35 @@
     }, { passive: true });
   }
 
-  /* Hero photograph: slow scroll drift */
-  var heroImg = d.querySelector('.hero picture');
-  if (heroImg && !reduce) {
-    var tick = false;
-    window.addEventListener('scroll', function () {
-      if (tick) return; tick = true;
-      requestAnimationFrame(function () { var y = Math.min(window.scrollY, 700); heroImg.style.transform = 'translate3d(0,' + (y * 0.12).toFixed(1) + 'px,0) scale(1.06)'; tick = false; });
-    }, { passive: true });
+  /* Text reveal for headings and leads that start below the fold.
+     The hero is left alone so the first paint is immediate. If JS or the
+     observer never runs, nothing is hidden. */
+  if (!reduce && 'IntersectionObserver' in window) {
+    var textIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('txt-in');
+        textIo.unobserve(en.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.2 });
+    d.querySelectorAll('main h2, main .lead').forEach(function (el) {
+      if (el.closest('.hero')) return;
+      var r = el.getBoundingClientRect();
+      if (r.top > window.innerHeight * 0.92) {
+        el.classList.add('txt-wait');
+        textIo.observe(el);
+      }
+    });
+  }
+
+  /* Hairline only. It does not cover the page, and it removes itself. */
+  if (!reduce) {
+    var bar = d.createElement('div');
+    bar.className = 'pre';
+    bar.setAttribute('aria-hidden', 'true');
+    d.body.insertBefore(bar, d.body.firstChild);
+    var dropBar = function () { if (bar.parentNode) bar.remove(); };
+    bar.addEventListener('animationend', dropBar);
+    window.setTimeout(dropBar, 700);
   }
 })();
