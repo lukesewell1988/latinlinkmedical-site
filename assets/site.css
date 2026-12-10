@@ -1,37 +1,46 @@
-/* Latin Link, December 2026. Newsreader + Source Sans 3, self-hosted (SIL OFL).
-   Four sizes only: --fs-ui 15px, --fs-body 18px, --fs-title ~30–40px, --fs-display ~44–68px. */
-@font-face{font-family:"LL Newsreader";src:url(fonts/newsreader-latin.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"LL Newsreader";src:url(fonts/newsreader-latinext.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:"LL Newsreader";src:url(fonts/newsreader-latin-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"LL Source Sans";src:url(fonts/sourcesans-latin.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"LL Source Sans";src:url(fonts/sourcesans-latinext.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+/* Latin Link, December 2026.
+   Serif: Source Serif 4 (Adobe, SIL OFL 1.1). Sans and mono: Geist and Geist Mono (Vercel, SIL OFL 1.1).
+   Self-hosted latin and latin-ext subsets, font-display: swap. These stand in for Anthropic's proprietary
+   serif, sans and mono. The font files are the OFL originals, not copies of Anthropic's faces.
+   Scale: UI 15px, body 17px, lead 18px, card 21px, title 28–38px, display 40–56px. */
+@font-face{font-family:"LL Serif";src:url(fonts/sourceserif4-latin.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"LL Serif";src:url(fonts/sourceserif4-latinext.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"LL Serif";src:url(fonts/sourceserif4-italic-latin.woff2) format("woff2");font-weight:400 500;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"LL Serif";src:url(fonts/sourceserif4-italic-latinext.woff2) format("woff2");font-weight:400 500;font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"LL Sans";src:url(fonts/geist-latin.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"LL Sans";src:url(fonts/geist-latinext.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"LL Mono";src:url(fonts/geistmono-latin.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"LL Mono";src:url(fonts/geistmono-latinext.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{
- --fh:"LL Newsreader","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
- --fb:"LL Source Sans","Source Sans 3","Segoe UI",sans-serif;
+ --fh:"LL Serif","Source Serif 4","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ --fb:"LL Sans",Geist,"Segoe UI",sans-serif;
+ --fm:"LL Mono","Geist Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
  --fs-ui:0.9375rem;
- --fs-body:1.125rem;
- --fs-title:clamp(1.875rem,1.35rem + 1.35vw,2.5rem);
- --fs-display:clamp(2.75rem,1.85rem + 2.6vw,4.25rem);
- --bg:#F6F3EC;--alt:#EFEAE1;--surface:#FBF9F5;--ink:#1E1A16;--mute:#4A453C;--line:#E0D8CC;--head:#171E2B;--link:#0B5568;--tint:#E4EEF1;
- --field:#FBF9F5;--field-line:#6E675C;
- --accent:#171E2B;--accent-lt:#0B5568;--on-accent:#F6F3EC;
- --panel:#171E2B;--panel-2:#10151E;--on-panel:#F6F3EC;--on-panel-mute:#D9D2C6;--panel-line:rgba(246,243,236,.2);
- --btn-n:#171E2B;--btn-n-ink:#F6F3EC;
+ --fs-body:1.0625rem;
+ --fs-lead:1.125rem;
+ --fs-sub:1.3125rem;
+ --fs-title:clamp(1.75rem,1.2rem + 1.35vw,2.375rem);
+ --fs-display:clamp(2.5rem,1.65rem + 2.15vw,3.5rem);
+ --bg:#FAF9F5;--alt:#F4F2EA;--surface:#FFFFFF;--ink:#141413;--soft:#30302E;--mute:#5E5D59;--line:#E4E1D4;--head:#141413;--link:#0B5568;--tint:#E5F0F2;
+ --field:#FFFFFF;--field-line:#5E5D59;
+ --accent:#141413;--accent-lt:#0B5568;--on-accent:#FAF9F5;
+ --panel:#161614;--panel-2:#10100E;--on-panel:#FAF9F5;--on-panel-mute:#D4D0C4;--panel-line:rgba(250,249,245,.18);
+ --btn-n:#141413;--btn-n-ink:#FAF9F5;
  --sh:none;--sh-h:none;
  --r:0px;--r-lg:0px;--max:1120px;--hd:64px;
- --s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px;--s6:80px;
- --sec:clamp(104px,12vw,168px);
+ --s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px;--s6:96px;
+ --sec:clamp(96px,9vw,128px);
  --ease:cubic-bezier(.2,.7,.2,1);
  color-scheme:light}
 /*DARK-START*/
-[data-theme="dark"]{--bg:#141311;--alt:#1C1B18;--surface:#1F1E1A;--ink:#EDE8DF;--mute:#C8C0B4;--line:#332F29;--head:#F6F1E8;--link:#B7DCE6;--tint:#243034;--field:#141311;--field-line:#8A8276;--accent:#EDE8DF;--accent-lt:#B7DCE6;--on-accent:#141311;--panel:#1C1B18;--panel-2:#0E0D0C;--on-panel:#F6F1E8;--on-panel-mute:#C8C0B4;--panel-line:rgba(246,241,232,.16);--btn-n:#EDE8DF;--btn-n-ink:#141311;--sh:none;--sh-h:none;color-scheme:dark}
+[data-theme="dark"]{--bg:#141413;--alt:#1C1B17;--surface:#22211C;--ink:#FAF9F5;--soft:#D4D0C4;--mute:#C9C4B8;--line:#34332C;--head:#FAF9F5;--link:#B7DCE6;--tint:#243033;--field:#141413;--field-line:#8A867C;--accent:#FAF9F5;--accent-lt:#B7DCE6;--on-accent:#141413;--panel:#10100E;--panel-2:#0C0C0A;--on-panel:#FAF9F5;--on-panel-mute:#C9C4B8;--panel-line:rgba(250,249,245,.16);--btn-n:#FAF9F5;--btn-n-ink:#141413;--sh:none;--sh-h:none;color-scheme:dark}
 [data-theme="dark"] .lg-row img{filter:invert(1) grayscale(1);opacity:.7}
 [data-theme="dark"] .lg-row li:hover img{opacity:.95}
 [data-theme="dark"] .latam,[data-theme="dark"] .iso{border:1px solid var(--line)}
 [data-theme="dark"] .media img,[data-theme="dark"] .bleed img{filter:brightness(.88)}
 [data-theme="dark"] .hd.scrolled{box-shadow:0 12px 30px -20px rgba(0,0,0,.8)}
 @media (prefers-color-scheme:dark){
-:root:not([data-theme]){--bg:#141311;--alt:#1C1B18;--surface:#1F1E1A;--ink:#EDE8DF;--mute:#C8C0B4;--line:#332F29;--head:#F6F1E8;--link:#B7DCE6;--tint:#243034;--field:#141311;--field-line:#8A8276;--accent:#EDE8DF;--accent-lt:#B7DCE6;--on-accent:#141311;--panel:#1C1B18;--panel-2:#0E0D0C;--on-panel:#F6F1E8;--on-panel-mute:#C8C0B4;--panel-line:rgba(246,241,232,.16);--btn-n:#EDE8DF;--btn-n-ink:#141311;--sh:none;--sh-h:none;color-scheme:dark}
+:root:not([data-theme]){--bg:#141413;--alt:#1C1B17;--surface:#22211C;--ink:#FAF9F5;--soft:#D4D0C4;--mute:#C9C4B8;--line:#34332C;--head:#FAF9F5;--link:#B7DCE6;--tint:#243033;--field:#141413;--field-line:#8A867C;--accent:#FAF9F5;--accent-lt:#B7DCE6;--on-accent:#141413;--panel:#10100E;--panel-2:#0C0C0A;--on-panel:#FAF9F5;--on-panel-mute:#C9C4B8;--panel-line:rgba(250,249,245,.16);--btn-n:#FAF9F5;--btn-n-ink:#141413;--sh:none;--sh-h:none;color-scheme:dark}
 :root:not([data-theme]) .lg-row img{filter:invert(1) grayscale(1);opacity:.7}
 :root:not([data-theme]) .lg-row li:hover img{opacity:.95}
 :root:not([data-theme]) .latam,:root:not([data-theme]) .iso{border:1px solid var(--line)}
@@ -41,12 +50,12 @@
 /*DARK-END*/
 *,*:before,*:after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hd) + 16px);-webkit-text-size-adjust:100%}
-body{margin:0;font-family:var(--fb);font-size:1.125rem;line-height:1.6;font-weight:400;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;font-family:var(--fb);font-size:var(--fs-body);line-height:1.6;font-weight:400;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-synthesis:none;font-variant-numeric:lining-nums}
 img{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:var(--fh);font-weight:500;color:var(--head);margin:0 0 var(--s2);text-wrap:balance}
-h1{font-size:clamp(2.5rem,1.6rem + 4vw,4.5rem);line-height:1.04;letter-spacing:-.035em}
-h2{font-size:clamp(2rem,1.4rem + 2.2vw,3rem);line-height:1.1;letter-spacing:-.025em;margin-bottom:var(--s3)}
-h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.01em;margin-bottom:var(--s1)}
+h1,h2,h3{font-family:var(--fh);font-weight:500;color:var(--head);margin:0 0 var(--s2);text-wrap:balance;font-optical-sizing:auto}
+h1{font-size:var(--fs-display);line-height:1.14;letter-spacing:-.011em;font-weight:400}
+h2{font-size:var(--fs-title);line-height:1.2;letter-spacing:-.012em;margin-bottom:var(--s3)}
+h3{font-size:var(--fs-sub);line-height:1.3;letter-spacing:-.011em;margin-bottom:var(--s1)}
 p{margin:0 0 var(--s2);text-wrap:pretty}
 a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px;transition:color .2s}
 a:hover{color:var(--head)}
@@ -652,7 +661,7 @@ h3,.faq summary,.person .nm,.form h3{font-family:var(--fh);font-weight:500;lette
 .btn:hover,.btn:active,.btn:hover .i{transform:none}
 .btn-p{background:var(--accent);color:var(--on-accent);box-shadow:none}
 .btn-p:hover{background:#2A3548;color:var(--on-accent);box-shadow:none}
-[data-theme="dark"] .btn-p:hover{background:#fff;color:#141311}
+[data-theme="dark"] .btn-p:hover{background:#fff;color:#141413}
 .btn-o{border-color:var(--head);color:var(--head);background:transparent}
 .btn-o:hover{background:var(--head);color:var(--bg);border-color:var(--head)}
 .btn-n{border-radius:0}
@@ -772,4 +781,60 @@ h3,.faq summary,.person .nm,.form h3{font-family:var(--fh);font-weight:500;lette
 [data-theme="dark"] .btn-o:hover{background:var(--on-panel);color:var(--bg)}
 @media (prefers-color-scheme:dark){
  :root:not([data-theme]) .hero .hero-fig img,:root:not([data-theme]) .phero:before,:root:not([data-theme]) .media img{filter:brightness(.86) saturate(.92)}
+}
+
+/* Calm type, December 2026.
+   Book-weight serif for headlines and decks, a plain sans for reading and UI,
+   mono only for language codes. Warm snow and charcoal, Latin Link teal kept
+   for links and the ring logo. Corners stay square except buttons and fields. */
+body{line-height:1.6}
+h1,h2{letter-spacing:-.012em}
+h1{font-weight:400;line-height:1.14;letter-spacing:-.011em}
+h1 em,h2 em{font-style:italic;font-weight:400}
+h1,.st-grid b{line-height:1.12!important;letter-spacing:-.014em;font-weight:400}
+h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
+.st-grid .st-w b{line-height:1.15!important;font-weight:500;letter-spacing:-.02em}
+.lens-t{line-height:1.35!important;font-weight:400;letter-spacing:-.01em}
+.lead,.hero .sub,.phero .sub{
+ font-family:var(--fh);
+ font-weight:400;
+ font-size:var(--fs-lead)!important;
+ line-height:1.45;
+ letter-spacing:0;
+ color:var(--ink)}
+.define p{font-family:var(--fh);font-size:var(--fs-lead)!important;line-height:1.5;color:var(--ink)}
+.pil h3,.who-i h3,.sct h3,.scard h3,.sg h3,.ilist h3,.lrow h3,.wk h3,.areas h3,.side-card h3{
+ font-family:var(--fb);
+ font-weight:600;
+ font-size:var(--fs-sub)!important;
+ line-height:1.3;
+ letter-spacing:-.011em}
+.faq summary{font-family:var(--fh);font-weight:500;font-size:var(--fs-lead)!important;line-height:1.35;letter-spacing:0}
+.ins-card h2,.ins-card h3,.ins-feature h3{
+ font-family:var(--fh);
+ font-weight:500;
+ letter-spacing:-.012em;
+ line-height:1.25;
+ font-size:clamp(1.375rem,1.1rem + .7vw,1.75rem)!important}
+.pil p,.who-i p,.sct p,.sg p,.scard-p,.ilist p,.lrow p,.wk p,.tl-step p,.faq details p,.side-note,.ins-card p,.ins-feature p,.form-sub{color:var(--soft)}
+.article-body,.prose{max-width:66ch}
+.article-body p,.prose p{line-height:1.65}
+.btn{border-radius:8px;letter-spacing:0;padding:10px 16px;min-height:40px;font-weight:500}
+.btn-p:hover{background:#2A2926}
+.theme-t,.nav-t{border-radius:8px}
+.field input,.field select,.field textarea,.chips label{border-radius:8px}
+.lens-tabs button{border-radius:8px}
+.lens-seg{border-radius:8px}
+.lens-seg button{border-radius:6px}
+.logo b{letter-spacing:.14em;font-weight:500}
+.lg-h,.ft h2,.ins-meta,.crumbs,.svc-for{letter-spacing:.01em;font-weight:400}
+.code{font-family:var(--fm);font-weight:500;letter-spacing:.02em}
+::selection{background:#E7E2D4;color:var(--head)}
+[data-theme="dark"] ::selection{background:#3A3832;color:var(--head)}
+@media (max-width:979px){
+ .nav-l>li>a,.mega-t{font-family:var(--fb);font-weight:500;font-size:var(--fs-sub)!important;letter-spacing:0;line-height:1.35}
+ .logo b{letter-spacing:.1em}
+}
+@media (prefers-color-scheme:dark){
+ :root:not([data-theme]) ::selection{background:#3A3832;color:var(--head)}
 }
