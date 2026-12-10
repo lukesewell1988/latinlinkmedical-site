@@ -11,10 +11,13 @@
 @font-face{font-family:"LL Sans";src:url(fonts/geist-latinext.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"LL Mono";src:url(fonts/geistmono-latin.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"LL Mono";src:url(fonts/geistmono-latinext.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"LL Manrope";src:url(fonts/manrope-600-latin.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"LL Manrope";src:url(fonts/manrope-600-latinext.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{
  --fh:"LL Serif","Source Serif 4","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
  --fb:"LL Sans",Geist,"Segoe UI",sans-serif;
  --fm:"LL Mono","Geist Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+ --fw:"LL Manrope",Manrope,"LL Sans",Geist,"Segoe UI",sans-serif;
  --fs-ui:0.9375rem;
  --fs-body:1.0625rem;
  --fs-lead:1.125rem;
@@ -105,7 +108,7 @@ a:hover{color:var(--head)}
 .hd .wrap{display:flex;align-items:center;gap:var(--s2);height:var(--hd)}
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--head);margin-right:auto}
 .logo svg{width:22px;height:22px;flex:0 0 auto;color:var(--mark);display:block}
-.logo b{display:block;font-family:var(--fh);font-weight:500;letter-spacing:-.018em;font-size:1.125rem;line-height:1;text-transform:none}
+.logo b{display:block;font-family:var(--fw);font-weight:600;letter-spacing:-.02em;font-size:16.5px;line-height:1;text-transform:none}
 .theme-t,.nav-t{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:none;border:1px solid var(--line);border-radius:10px;height:42px;color:var(--head);cursor:pointer;font:500 1rem var(--fb);transition:background-color .2s,border-color .2s}
 .theme-t{width:42px;padding:0}
 .theme-t:hover,.nav-t:hover{background:var(--alt);border-color:var(--field-line)}
@@ -652,7 +655,7 @@ h3,.faq summary,.person .nm,.form h3{font-family:var(--fh);font-weight:500;lette
 .hd.scrolled{box-shadow:none}
 .logo{gap:9px}
 .logo svg{width:22px;height:22px;color:var(--mark)}
-.logo b{font-family:var(--fh);font-weight:500;font-size:1.125rem!important;letter-spacing:-.018em;text-transform:none;white-space:nowrap;line-height:1}
+.logo b{font-family:var(--fw);font-weight:600;font-size:16.5px!important;letter-spacing:-.02em;text-transform:none;white-space:nowrap;line-height:1}
 .nav-l>li:has(>a[href$="#sectors"]){display:none}
 .theme-t,.nav-t{border-radius:0;height:44px}
 .theme-t{border-color:transparent;width:44px}
@@ -770,7 +773,7 @@ h3,.faq summary,.person .nm,.form h3{font-family:var(--fh);font-weight:500;lette
  .nav{position:fixed;inset:var(--hd) 0 0 0;z-index:60;padding:12px clamp(24px,4vw,40px) 32px;border-radius:0}
  .nav-l>li>a,.mega-t{font-size:var(--fs-title)!important;border-bottom:0;padding:14px 0;font-family:var(--fh)}
  .mg-l b{font-size:var(--fs-body)!important;font-family:var(--fh)}
- .logo b{letter-spacing:-.018em;font-size:1.0625rem!important}
+ .logo b{letter-spacing:-.02em;font-size:16.5px!important}
  .hero-in{padding-top:28px;padding-bottom:20px}
  .about .media img{height:auto;max-height:420px;aspect-ratio:3/2}
 }
@@ -829,7 +832,7 @@ h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
 .lens-seg button{border-radius:6px}
 .logo,.logo:hover{color:var(--head)}
 .logo svg{color:var(--mark)}
-.logo b{font-family:var(--fh);font-weight:500;font-size:1.125rem!important;letter-spacing:-.018em;text-transform:none;line-height:1}
+.logo b{font-family:var(--fw);font-weight:600;font-size:16.5px!important;letter-spacing:-.02em;text-transform:none;line-height:1}
 .ft .logo,.ft .logo:hover{color:var(--on-panel)}
 .ft .logo svg{color:var(--mark-on-dark)}
 .lg-h,.ft h2,.ins-meta,.crumbs,.svc-for{letter-spacing:.01em;font-weight:400}
@@ -838,7 +841,7 @@ h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
 [data-theme="dark"] ::selection{background:#3A3832;color:var(--head)}
 @media (max-width:979px){
  .nav-l>li>a,.mega-t{font-family:var(--fb);font-weight:500;font-size:var(--fs-sub)!important;letter-spacing:0;line-height:1.35}
- .logo b{letter-spacing:-.016em;font-size:1.0625rem!important}
+ .logo b{letter-spacing:-.02em;font-size:16.5px!important;font-weight:600}
  .logo svg{width:20px;height:20px}
 }
 @media (prefers-color-scheme:dark){
