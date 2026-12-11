@@ -36,7 +36,7 @@ NAV_SERVICES = [
     ("ifu-translation/", "IFU translation"),
     ("pharmaceutical-translation/", "Pharmaceutical translation"),
     ("life-sciences-translation/", "Life sciences translation"),
-    ("medical-communications-translation/", "Publications into English"),
+    ("medical-communications-translation/", "Medical writing"),
 ]
 NAV_LANGS = [
     ("languages-regulatory-markets/", "All languages"),
@@ -113,8 +113,9 @@ def quick_quote(root):
     return f'''<section class="quickquote" id="quick-quote" aria-labelledby="qq-h">
   <h2 id="qq-h">Quick quote</h2>
   <p class="qq-sub">Free, no obligation. We reply with scope, languages and a delivery date. No rates on this form.</p>
-  <form id="quick-quote-form" action="https://formspree.io/f/FORMSPREE_ID_TODO" method="post" data-endpoint="https://formspree.io/f/FORMSPREE_ID_TODO" data-mailto="projects@latinlink.com">
+  <form id="quick-quote-form" action="https://formspree.io/f/xzegeggd" method="post" data-endpoint="https://formspree.io/f/xzegeggd" data-mailto="projects@latinlink.com">
     <input type="hidden" name="form-name" value="quick-quote">
+    <input type="hidden" name="_subject" value="Quick quote request — latinlinkmedical.com">
     <input type="hidden" name="page" value="">
     <p aria-hidden="true" class="hp"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
     <div class="fgrid">
@@ -145,7 +146,7 @@ def quick_quote(root):
     </div>
     <p class="consent">We use these details only to reply to your request. See our <a href="{root}privacy/">privacy notice</a>. Confidential files are not accepted on this form.</p>
     <button class="btn btn-p" type="submit">Get my quote</button>
-    <p class="fnote" id="qq-note">Please do not attach files here. We will reply from projects@latinlink.com with a secure way to send them. If the form service is not connected yet, your email app opens a message to that address instead.</p>
+    <p class="fnote" id="qq-note">Please do not attach files here. We will reply from projects@latinlink.com with a secure way to send them. If the form cannot be sent, your email app opens a message to that address instead.</p>
     <p aria-live="polite" class="status" id="qq-status" role="status"></p>
   </form>
 </section>'''

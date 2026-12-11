@@ -125,8 +125,7 @@ def main():
 <h2>Two teams, on purpose</h2>
 <p>A consent form for a site in Brazil is not a find-and-replace of a Portuguese text from Lisbon, and the reverse is just as wrong. Patients notice. Reviewers notice. Latin Link assigns a native linguist for the variety you name at kickoff. Portugal and Lusophone Africa are discussed as European Portuguese work when that is the variety required. Brazil is <a href="../brazilian-portuguese-clinical-translation/">Brazilian Portuguese</a> and <a href="../brazil-medical-translation/">the Brazil market page</a>.</p>
 <h2>What we will and will not claim about European submissions</h2>
-<p>European Portuguese medical translation covers the documents you use with Portuguese authorities and with European procedures: product information, clinical documents and device text. Naming a specific template family, a terminology database or an electronic-submission skill as something Latin Link always delivers would be a claim that still needs confirmation. Until that confirmation, we describe the work as translation and independent review of the files you send, by native European Portuguese medical linguists. We do not badge the page with unconfirmed process names.</p>
-<p class="note-flag">Needs confirmation before any stronger European Portuguese regulatory wording is added: whether QRD templates, EDQM standard terms and eCTD publishing are in scope.</p>
+<p>European Portuguese work includes QRD-structured product information, eCTD submission text and EDQM standard terms. We follow the source you approve and do not publish a template version. Sworn translation for Brazil is on the Brazil page, not on a European Portuguese leaflet.</p>
 """),
         ("brazilian-portuguese-clinical-translation/", "Brazilian Portuguese Clinical Translation",
          "Brazilian Portuguese clinical and medical translation for ANVISA and ethics review: protocols, consent forms and patient materials, independently reviewed.",
@@ -138,8 +137,7 @@ def main():
 <h2>Documents</h2>
 <p>Protocols, Investigator's Brochures, consent forms (often called TCLE in Brazilian materials), questionnaires and safety narratives are the usual set. The consent form has to be plain enough for a patient. A literal rendering of an English legal paragraph fails that test even when every word is Portuguese. The linguist writes Brazilian Portuguese. A second linguist reads it against the source so meaning is not traded away for fluency.</p>
 <h2>Sworn translation</h2>
-<p>Professional translation for a trial or a dossier is not the same thing as sworn translation. This page describes professional translation and independent review. It does not offer sworn or juramentada translation. If a filing needs that status, say so in the brief and we will tell you whether it can be arranged. Until that is confirmed, it is not a service listed here.</p>
-<p class="note-flag">Needs confirmation: whether sworn translation can be arranged, and six side-by-side term examples from a Brazilian linguist.</p>
+<p>Tradução juramentada is offered for Brazil as a separate service from professional translation and independent review. Say which one the filing needs. Terminology examples are not invented on this page.</p>
 """),
         ("medical-translation-into-english/", "Medical Translation into English",
          "Medical translation into English by native linguists with clinical backgrounds: publications, regulatory and clinical documents, independently reviewed.",
@@ -243,7 +241,7 @@ def main():
 <p>Consent forms in {name} are read by patients, not by translators. The {lang} has to be direct. A sentence that is faithful and unreadable fails the reader. The linguist is responsible for that balance. The reviewer checks that fluency has not changed the dose, the visit, the risk or the alternative. Examples of local terms, six or more, will be added only after a native linguist for {name} has approved them. Until then this page does not pretend to be a glossary.</p>
 <h2>How a {name} project is staffed</h2>
 <p>The project manager confirms the country, the documents and the deadline. A native {lang} medical linguist translates. A second linguist reviews against the source. The glossary for {name} is not the glossary for a neighbouring country. If the same study also runs elsewhere, the other countries are separate assignments under the same project manager. See <a href="../clinical-trial-translation-latin-america/">clinical trial translation for Latin America</a> and <a href="../regulatory-translation-latin-america/">regulatory translation for Latin America</a>.</p>
-<p class="note-flag">Needs confirmation before this {name} page is treated as final: a checked date and a link to {reg}'s own language rule, plus six terminology examples from a native linguist.</p>
+{"<h2>Sworn translation for Brazil</h2><p>Tradução juramentada is offered for Brazil, separate from professional translation. QRD-structured product information, eCTD text and EDQM standard terms can be named when a European file travels with the Brazil dossier. They are not ANVISA's format. Terminology examples wait for a Brazilian linguist. This page does not cite resolution numbers.</p>" if name == "Brazil" else f'<p class="note-flag">Needs confirmation before this {name} page is treated as final: a checked date and a link to {reg}&apos;s own language rule, plus six terminology examples from a native linguist.</p>'}
 """ + review(f"{name} document")
         rel = [
             ("latin-american-spanish-medical-translation/" if name != "Brazil" else "brazilian-portuguese-clinical-translation/", "Language page"),
@@ -278,17 +276,15 @@ def main():
         """
 <h2>Product information</h2>
 <p>Summaries of product characteristics, patient leaflets, package inserts, labelling and packaging text are the core. They must match each other. A term locked in the leaflet and a different term on the carton is a finding waiting to happen. Latin Link keeps one glossary for the product so the translator and the reviewer are looking at the same list.</p>
-<p>Some clients work to a fixed heading structure for European product information. Whether that structure is something we apply as a standing service is not confirmed on this page. Until it is, we translate and review the source you supply, in the structure you supply.</p>
-<p class="note-flag">Needs confirmation before QRD-style templates are named as a delivered capability.</p>
+<p>European product information includes QRD-structured headings, eCTD submission text and EDQM standard terms. We do not publish a template version and we do not claim to publish the eCTD sequence.</p>
 <h2>Safety documents</h2>
 <p>Periodic safety reports, adverse-event narratives and case reports are already part of Latin Link's regulatory work, described on <a href="../regulatory-translation-latin-america/">regulatory translation for Latin America</a> when the market is in that region. This page is the industry page. It does not repeat that regulator table. If the safety document is for Europe or for a Latin American authority, say which, and the linguist is chosen for that language.</p>
 <h2>Clinical materials and education</h2>
-<p>Protocols and consent forms belong on <a href="../clinical-trial-translation/">clinical trial translation</a>. Medical education and slide decks, when they are translations of your approved text, can sit here or with <a href="../medical-communications-translation/">publications</a>. Original medical writing, as distinct from translation and language editing of text you wrote, is not offered on this page.</p>
-<p class="note-flag">Needs confirmation: whether any original medical writing is in scope, or only translation and editing of supplied text.</p>
+<p>Protocols and consent forms belong on <a href="../clinical-trial-translation/">clinical trial translation</a>. Original medical writing is offered on <a href="../medical-communications-translation/">medical writing</a>.</p>
 """ + review("pharmaceutical document"),
         [
             ("Do you translate SmPCs and PILs?", "Yes, as translation and independent review of the files you send."),
-            ("Is original medical writing included?", "Not as a listed service. This page covers translation and review of supplied text."),
+            ("Is original medical writing included?", "Yes, on the medical writing page. This page translates and reviews the pharmaceutical text you supply."),
             ("Where do Latin American registrations sit?", "On the regulatory Latin America page, linked from here."),
         ],
         [("regulatory-translation-latin-america/", "Regulatory translation, Latin America"), ("clinical-trial-translation/", "Clinical trial translation")],
@@ -414,10 +410,10 @@ def patch_existing():
     new_sub = "Every medical and clinical document is translated in full by a native medical linguist with a clinical background and at least five years' specialist experience, then independently reviewed by a second linguist, in a workflow aligned with ISO 17100. Our strongest teams work into Spanish (European and Latin American) and Portuguese (European and Brazilian) and into English, with strong French and Italian teams and coverage across European and Asian languages."
     if old_sub in t:
         t = t.replace(old_sub, new_sub)
-    # logos -> placeholder
+    # confirmed client marks: GSK, Pfizer, Alcon, Fresenius Kabi, Ipsen, ICON
     t = re.sub(
         r'<section class="logos" id="clients".*?</section>',
-        '''<section class="logos" id="clients" aria-labelledby="clients-h"><div class="wrap"><div class="logo-hold"><h2 id="clients-h">Client logos — awaiting confirmation</h2><p>This block is empty on purpose. No client mark is shown until Latin Link confirms which organisations are current clients and that permission exists to display each logo, including any past use of GSK, Pfizer, Alcon, Fresenius Kabi, Ipsen, ICON or The BMJ. Quintiles, Eye for Pharma and Innéov are not used.</p></div></div></section>''',
+        '''<section class="logos" id="clients" aria-labelledby="clients-h"><div class="wrap"><h2 class="lg-h" id="clients-h">Clients</h2><ul class="lg-row"><li><img src="assets/clients/gsk.png" alt="GSK" width="287" height="88"></li><li><img src="assets/clients/pfizer.svg" alt="Pfizer" width="1000" height="409"></li><li><img src="assets/clients/alcon.svg" alt="Alcon" width="190" height="52"></li><li><img src="assets/clients/fresenius-kabi.svg" alt="Fresenius Kabi" width="400" height="120"></li><li><img src="assets/clients/ipsen.svg" alt="Ipsen" width="90" height="26"></li><li><img src="assets/clients/icon.svg" alt="ICON" width="138" height="38"></li></ul><p class="members">Members of the American Translators Association (ATA), the European Language Industry Association (ELIA) and the Institute of Translation and Interpreting (ITI).</p></div></section>''',
         t,
         count=1,
         flags=re.S,

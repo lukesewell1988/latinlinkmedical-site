@@ -4,10 +4,9 @@ Deploy: upload this folder as-is to Cloudflare Pages or Netlify (publish directo
 Pages: index.html (home), privacy.html, 404.html. Assets in /assets. Brochure: /latin-link-brochure-2026.pdf
 _headers sets security and cache headers on both hosts.
 
-Quote form: by default builds a pre-filled email to projects@latinlink.com (no backend).
- - Netlify Forms: in index.html add data-netlify="true" netlify-honeypot="bot-field" to <form id="quote-form"> and set data-endpoint="/".
- - Formspree: set data-endpoint="https://formspree.io/f/YOUR_ID" on the form.
-Then change the note under the button, which currently says it opens the email app.
+Quote form: posts to Formspree at https://formspree.io/f/xzegeggd, which emails projects@latinlink.com.
+ If that request fails, site.js opens a pre-filled email to projects@latinlink.com.
+ The hidden subject is "Quick quote request — latinlinkmedical.com". The honeypot field is _gotcha.
 
 v3 (21 Nov 2026): home + 4 service pages (clinical-trial-translation, regulatory-translation-latin-america,
 medical-device-translation, medical-communications-translation). Pages are produced by

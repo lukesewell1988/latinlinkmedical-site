@@ -1,12 +1,36 @@
-Client logos shown on this site (monochrome versions made from the originals)
-All from the "Trusted & used by 2,000+ big brands worldwide" logo wall on https://latinlink.com/ (home page).
+Client marks on the homepage. Shown in greyscale. Luke confirmed on 11 Dec 2026 that these six are clients and that the logos may be shown. No testimonials. Quintiles, Eye for Pharma and Innéov are not used. The BMJ is not on this strip.
 
-pfizer.png             Pfizer           https://latinlink.com/Content/Images/brand5_180x90_1.png
-gsk.png                GSK              https://latinlink.com/Content/Images/brand11_180x90.png
-fresenius-kabi.png     Fresenius Kabi   https://latinlink.com/Content/Images/brand2_180x90_1.png
-ipsen.png              Ipsen            https://latinlink.com/Content/Images/brand6_180x90_1.png
-icon.png               ICON             https://latinlink.com/Content/Images/brand4_180x90_1.jpg
+gsk.png
+  GSK wordmark, flattened from the official 2022 logo.
+  Source file: https://en.wikipedia.org/wiki/File:GSK_logo_2022.svg
+  Wikipedia source note: GSK Brand Hub, in use from 9 June 2022.
+  The published SVG embeds raster letterforms behind clip paths (about 1.5 MB). The file here is a small PNG of that rendered wordmark, not a redraw.
+  Wikipedia marks the file public domain in the United States as a text logo, and says not to copy it to Wikimedia Commons because of the UK threshold of originality. It is shown here because Latin Link confirmed permission to display the client mark.
 
-The BMJ is shown as a text wordmark set in the site font (not the BMJ logo); named in the Latin Link brochure (monthly Good Medical Practice content).
-Pfizer is also named in the brochure (translation into English).
+pfizer.svg
+  https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg
+  Public domain (text logo). Credit: Pfizer, from https://www.pfizer.com/our-visual-identity
+  Trademark remains Pfizer's.
 
+alcon.svg
+  https://commons.wikimedia.org/wiki/File:Alcon_Logo_2019.svg
+  Public domain (text logo). Credit: Alcon AG, from https://www.de.alcon.com/de
+  Trademark remains Alcon's.
+
+fresenius-kabi.svg
+  https://commons.wikimedia.org/wiki/File:Fresenius_Kabi_Logo.svg
+  Public domain (text logo). Credit: Fresenius Kabi press PDF
+  http://www.fresenius-kabi.com/files/News__HESylation_Bayer_Extension_2010_01_12_12POLEOP.pdf
+  Trademark remains Fresenius Kabi's.
+
+ipsen.svg
+  https://commons.wikimedia.org/wiki/File:Ipsen_logo.svg
+  Public domain (text logo). Credit: Ipsen, http://www.ipsen.com/
+  Trademark remains Ipsen's.
+
+icon.svg
+  Official file from ICON's site: https://www.iconplc.com/themes/custom/iconplc/logo.svg
+  Also published at https://en.wikipedia.org/wiki/File:ICONplc.svg
+  Shown because Latin Link confirmed permission to display the client mark. Trademark remains ICON's.
+
+Memberships, named in text, not as logo files: American Translators Association (ATA), European Language Industry Association (ELIA), Institute of Translation and Interpreting (ITI).

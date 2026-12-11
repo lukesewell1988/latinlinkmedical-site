@@ -6,7 +6,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ORIGIN = "https://latinlinkmedical.com"
+ORIGIN = __import__("json").loads((ROOT / "site.config.json").read_text())["origin"].rstrip("/")
 
 class P(HTMLParser):
     def __init__(self):

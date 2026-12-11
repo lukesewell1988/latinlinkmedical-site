@@ -129,7 +129,8 @@
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (form.elements['bot-field'] && form.elements['bot-field'].value) return; /* honeypot */
+    var honey = form.querySelector('input[name="_gotcha"], input[name="bot-field"]');
+    if (honey && honey.value) return;
     if (!form.checkValidity()) { form.reportValidity(); return; }
     var endpoint = form.getAttribute('data-endpoint') || '';
     if (!endpoint || endpoint.indexOf('FORMSPREE_ID_TODO') !== -1) { openMail(); return; }
@@ -140,14 +141,14 @@
       .then(function (r) {
         if (!r.ok) throw new Error('send failed');
         form.reset();
-        status.textContent = 'Thank you. Your request has been sent and we will reply shortly.';
+        status.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.';
       })
       .catch(function () { openMail(); });
   });
 
   }
 
-  /* Quick Quote box: same mailto fallback. A Formspree id of FORMSPREE_ID_TODO is treated as unset. */
+  /* Quick Quote posts to Formspree. Mailto is the fallback when that request fails, or when the endpoint is still the placeholder. */
   var qq = d.getElementById('quick-quote-form');
   if (qq) {
     var pageField = qq.querySelector('input[name="page"]');
@@ -167,7 +168,7 @@
         var lines = ['Hello Latin Link team,', '', 'Quick quote request from ' + (fd.get('page') || location.pathname), '',
           'Name: ' + (fd.get('name') || ''), 'Work email: ' + (fd.get('email') || ''), 'Company: ' + (fd.get('company') || ''),
           'Languages: ' + (langs.join(', ') || '-'), 'Document type: ' + (fd.get('doctype') || '-'), 'Deadline: ' + (fd.get('deadline') || '-'), ''];
-        window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Quick quote (latinlinkmedical.com)') + '&body=' + encodeURIComponent(lines.join('\r\n'));
+        window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Quick quote request — latinlinkmedical.com') + '&body=' + encodeURIComponent(lines.join('\r\n'));
         if (qqStatus) qqStatus.textContent = 'Your email app should open a message to projects@latinlink.com. If it does not, email that address directly. Please do not attach confidential files until we reply.';
       }
       if (!endpoint || endpoint.indexOf('FORMSPREE_ID_TODO') !== -1) { qqMail(); return; }
