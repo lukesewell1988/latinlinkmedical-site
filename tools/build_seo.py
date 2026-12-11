@@ -66,7 +66,7 @@ def links(items, root):
 def header(root):
     return f'''<header class="hd">
  <div class="wrap">
-  <a class="logo" href="{root or "./"}" aria-label="Latin Link, home"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><use href="#ring"/></svg><span><b>Latin Link</b></span></a>
+  <a class="logo" href="{root or "./"}" aria-label="Latin Link, home"><svg class="lm" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M16.560 24.712A11.0 11.0 0 1 1 25.006 30.898" fill="none" stroke="currentColor" stroke-width="3.4"/><circle cx="13.5" cy="20" r="11.0" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M16.560 15.288A11.0 11.0 0 0 1 25.006 9.102" fill="none" stroke="currentColor" stroke-width="3.4"/></svg><span><b>Latin Link</b></span></a>
   <button class="theme-t" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="i ti-moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i ti-sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
   <button class="nav-t" type="button" aria-expanded="false" aria-controls="nav"><span></span>Menu</button>
   <nav class="nav" id="nav" aria-label="Main">
@@ -95,7 +95,7 @@ def footer(root):
  <div class="wrap">
   <div class="fgr">
    <div class="f-brand">
-    <a class="logo" href="{root or "./"}" aria-label="Latin Link, home"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><use href="#ring"/></svg><span><b>Latin Link</b></span></a>
+    <a class="logo" href="{root or "./"}" aria-label="Latin Link, home"><svg class="lm" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M16.560 24.712A11.0 11.0 0 1 1 25.006 30.898" fill="none" stroke="currentColor" stroke-width="3.4"/><circle cx="13.5" cy="20" r="11.0" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M16.560 15.288A11.0 11.0 0 0 1 25.006 9.102" fill="none" stroke="currentColor" stroke-width="3.4"/></svg><span><b>Latin Link</b></span></a>
     <p class="fdesc">Latin Link translates medical and clinical documents in full, then has a second linguist review the work. Based in London, with teams across Europe and Latin America. Contact projects@latinlink.com.</p>
     <p class="f-iso"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg> Workflow aligned with ISO 17100</p>
    </div>
@@ -182,6 +182,8 @@ def head(title, meta, path, schemas, depth):
 <meta name="twitter:description" content="{esc(meta)}">
 <meta name="author" content="Latin Link (Language Partners Ltd)">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{root}favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{root}apple-touch-icon.png">
 <link rel="preload" href="{root}assets/fonts/sourceserif4-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{root}assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>

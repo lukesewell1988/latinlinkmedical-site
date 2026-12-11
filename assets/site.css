@@ -864,3 +864,7 @@ h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
 .prose-page .wrap{max-width:46rem}
 .prose-page h2{margin-top:1.6em}
 .note-flag{font-size:var(--fs-ui);color:var(--mute);border-left:1px solid var(--head);padding-left:var(--s3)}
+
+/* B2 linked-rings logo mark */
+.logo svg.lm{width:28px;height:28px}
+@media (max-width:979px){.logo svg.lm{width:26px;height:26px}}
