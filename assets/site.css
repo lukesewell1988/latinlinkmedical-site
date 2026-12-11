@@ -361,6 +361,8 @@ fieldset.field{border:0;margin:0;padding:0;min-width:0}
 .f-contact li{color:var(--on-panel-mute)}
 .ft .legal{margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--panel-line);display:flex;flex-wrap:wrap;gap:8px var(--s3);justify-content:space-between;font-size:.875rem}
 .pre-ft{background:var(--panel);color:#fff;padding:var(--s5) 0}
+.pre-ft .btn-o{border-color:#FAF9F5;color:#FAF9F5}
+.pre-ft .btn-o:hover{background:#FAF9F5;color:#161614;border-color:#FAF9F5}
 .pre-ft-in{display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center;justify-content:space-between}
 .pre-ft p{margin:0;font-size:1.25rem}
 /* service + article pages */
@@ -594,7 +596,7 @@ html.no-js .tl-step:after{transform:none}
 .lens-from{background:var(--panel);color:var(--on-panel)}
 .lens-to{background:var(--surface);border:1px solid var(--line);box-shadow:var(--sh)}
 .lens-k{margin:0;font:500 .875rem var(--fb);letter-spacing:.04em;text-transform:uppercase}
-.lens-from .lens-k{color:var(--accent-lt)}
+.lens-from .lens-k{color:var(--mark-on-dark)}
 .lens-to .lens-k{color:var(--link)}
 .lens-t{margin:0;font:400 clamp(1.375rem,1.1rem + 1.1vw,2rem)/1.3 var(--fh);letter-spacing:-.01em;text-wrap:pretty}
 .lens-from .lens-t{color:#fff}
@@ -728,7 +730,12 @@ h3,.faq summary,.person .nm,.form h3{font-family:var(--fh);font-weight:500;lette
 /* inner pages: the laboratory photograph, not a blue molecule wash */
 .phero{background:var(--bg);color:var(--ink);padding:0;overflow:visible}
 .phero:before{content:"";display:block;position:relative;inset:auto;z-index:0;height:34vh;min-height:200px;max-height:320px;background:url(img/lab-microscope.jpg) 50% 30%/cover no-repeat;background-image:image-set(url(img/lab-microscope.webp) type("image/webp"),url(img/lab-microscope.jpg) type("image/jpeg"))}
+@media (max-width:979px){
+ .phero:has(.phero-lcp):before{display:none}
+ .phero-lcp{display:block;width:100%;height:34vh;min-height:200px;max-height:280px;object-fit:cover;object-position:50% 30%}
+}
 .phero:after{display:none}
+.phero-lcp{display:none}
 .phero h1,.phero .sub{color:var(--head)}
 .phero .sub{color:var(--mute)}
 .phero .wrap{padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(36px,5vw,72px)}
