@@ -869,3 +869,16 @@ h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
 .logo svg.lm{width:28px;height:28px}
 .logo b{font-size:20px!important;font-weight:600;letter-spacing:-.02em}
 @media (max-width:979px){.logo svg.lm{width:26px;height:26px}}
+
+/* Image quality pass, 11 Dec 2026: high-resolution laboratory photograph on inner-page heroes.
+   Phones/tablets keep the existing 1400px file (already >=2x there). Desktop: the photo is a tall
+   side panel, so serve 3200px at 1x and the 5000px original-derived file at 2x. AVIF first, then WebP, then JPEG. */
+@media (max-width:979px){
+ .phero:before{background-image:image-set(url(img/lab-microscope-1600.avif) type("image/avif"),url(img/lab-microscope.webp) type("image/webp"),url(img/lab-microscope.jpg) type("image/jpeg"))}
+}
+@media (min-width:980px){
+ .phero:before{
+  background-image:url(img/lab-microscope-3200.jpg);
+  background-image:image-set(url(img/lab-microscope-3200.avif) type("image/avif") 1x,url(img/lab-microscope-5000.avif) type("image/avif") 2x,url(img/lab-microscope-3200.webp) type("image/webp") 1x,url(img/lab-microscope-5000.webp) type("image/webp") 2x,url(img/lab-microscope-3200.jpg) type("image/jpeg") 1x,url(img/lab-microscope-3200.jpg) type("image/jpeg") 2x);
+ }
+}

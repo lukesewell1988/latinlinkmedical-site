@@ -190,7 +190,7 @@ def head(title, meta, path, schemas, depth):
 <link rel="preload" href="{root}assets/fonts/manrope-600-latin.woff2" as="font" type="font/woff2" crossorigin>
 {blocks}
 <script src="{root}assets/theme-init.js"></script>
-<link rel="stylesheet" href="{root}assets/site.css?v=20261211f">
+<link rel="stylesheet" href="{root}assets/site.css?v=20261211g">
 <script src="{root}assets/analytics.js?v=20261211c" defer></script>
 <script src="{root}assets/site.js?v=20261211c" defer></script>
 </head>

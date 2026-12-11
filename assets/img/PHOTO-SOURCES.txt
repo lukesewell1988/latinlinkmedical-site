@@ -6,3 +6,12 @@ hero / band / lab-crop: existing site photography, unchanged.
 
 These are stock photographs of laboratory work. They are not Latin Link staff and are not presented as such.
 Fonts: Jost (headings, existing, SIL OFL) and Inter (body, SIL OFL, see assets/fonts/INTER-OFL-LICENSE.txt), both self-hosted.
+
+High-resolution responsive versions, 11 Dec 2026 (image quality pass):
+  bench-microscope-{800,1200,1600,2400,3200,5600}.{avif,webp} and -{800,1600,3200}.jpg
+    From the Pexels original of photo 4031654 (8252x5501), https://www.pexels.com/photo/close-up-shot-of-a-scientist-using-a-microscope-4031654/ (Pexels License).
+    Homepage hero. The desktop hero is a tall side panel, so it needs about 5500px of source width to be sharp at 2x.
+  lab-microscope-{800,1200,1600,2400,3200,5000}.{avif,webp} and -{800,1600,3200}.jpg
+    From the Pexels original of photo 8442104 (5192x3466), https://www.pexels.com/photo/woman-in-white-protective-suit-using-white-and-black-machine-8442104/ (Pexels License).
+    Homepage "about" photo and the inner-page hero panel.
+  AVIF quality about 52-58, WebP 77-80, JPEG 80. Nothing was upscaled.

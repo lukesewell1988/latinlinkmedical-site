@@ -5,6 +5,7 @@ gsk.png
   Source file: https://en.wikipedia.org/wiki/File:GSK_logo_2022.svg
   Wikipedia source note: GSK Brand Hub, in use from 9 June 2022.
   The published SVG embeds raster letterforms behind clip paths (about 1.5 MB). The file here is a small PNG of that rendered wordmark, not a redraw.
+  gsk-640.png (11 Dec 2026): the same official SVG rendered at 640x206 with headless Chrome, so the mark stays sharp at 2x and 3x. Used on the site instead of gsk.png.
   Wikipedia marks the file public domain in the United States as a text logo, and says not to copy it to Wikimedia Commons because of the UK threshold of originality. It is shown here because Latin Link confirmed permission to display the client mark.
 
 pfizer.svg
