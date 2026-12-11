@@ -29,7 +29,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "@id": "https://latinlinkmedical.com/contact/#webpage", "url": "https://latinlinkmedical.com/contact/", "name": "Contact Latin Link for a Quote | Latin Link", "description": "Contact the Latin Link Projects Team at projects@latinlink.com for a medical translation quote. The form sends to that address."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where do I send files?", "acceptedAnswer": {"@type": "Answer", "text": "Do not attach confidential files to the form. We reply from projects@latinlink.com with a secure way to send them."}}, {"@type": "Question", "name": "Who replies?", "acceptedAnswer": {"@type": "Answer", "text": "The Latin Link Projects Team, from projects@latinlink.com."}}]}</script>
 <script src="../assets/theme-init.js"></script>
-<link rel="stylesheet" href="../assets/site.css?v=20261211a">
+<link rel="stylesheet" href="../assets/site.css?v=20261211d">
 <script src="../assets/analytics.js?v=20261211c" defer></script>
 <script src="../assets/site.js?v=20261211c" defer></script>
 </head>
@@ -53,7 +53,7 @@
     <li><a href="../insights/">Insights</a></li>
     <li><a href="../about-governance/">About</a></li>
    </ul>
-   <a class="btn btn-p btn-sm" href="../#quote">Request a quote</a>
+   <a class="btn btn-p btn-sm" href="#quick-quote">Request a quote</a>
   </nav>
  </div>
 </header>
@@ -71,12 +71,52 @@ Phone <a href="tel:+442032864122">+44 (0)20 3286 4122</a><br>
 Latin Link, a trading name of Language Partners Ltd<br>
 12 Hammersmith Grove, London W6 7AP, United Kingdom</p>
 <p>The form below is sent to that email address. If it cannot be sent, your email app opens a message to projects@latinlink.com instead. Please do not attach confidential files.</p>
+<section class="quickquote" id="quick-quote" aria-labelledby="qq-h">
+  <h2 id="qq-h">Quick quote</h2>
+  <p class="qq-sub">Free, no obligation. We reply with scope, languages and a delivery date. No rates on this form.</p>
+  <form id="quick-quote-form" action="https://formspree.io/f/xzegeggd" method="post" data-endpoint="https://formspree.io/f/xzegeggd" data-mailto="projects@latinlink.com">
+    <input type="hidden" name="form-name" value="quick-quote">
+    <input type="hidden" name="_subject" value="Quick quote request — latinlinkmedical.com">
+    <input type="hidden" name="page" value="">
+    <p aria-hidden="true" class="hp"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+    <div class="fgrid">
+      <div class="field"><label for="qq-name">Name</label><input id="qq-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="qq-email">Work email</label><input id="qq-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field full"><label for="qq-company">Company</label><input id="qq-company" name="company" type="text" autocomplete="organization" required></div>
+      <fieldset class="field full"><legend>Languages <span class="opt">(choose any)</span></legend>
+        <div class="chips">
+          <label><input type="checkbox" name="languages" value="Spanish (Spain)"> Spanish (Spain)</label>
+          <label><input type="checkbox" name="languages" value="Spanish (Latin America)"> Spanish (Latin America)</label>
+          <label><input type="checkbox" name="languages" value="Brazilian Portuguese"> Brazilian Portuguese</label>
+          <label><input type="checkbox" name="languages" value="European Portuguese"> European Portuguese</label>
+          <label><input type="checkbox" name="languages" value="Into English"> Into English</label>
+          <label><input type="checkbox" name="languages" value="French or Italian"> French or Italian</label>
+          <label><input type="checkbox" name="languages" value="Other European or Asian"> Other European or Asian</label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="qq-doc">What needs translating?</label>
+        <select id="qq-doc" name="doctype" required>
+          <option value="">Select…</option>
+          <option>Clinical trial documents</option>
+          <option>Regulatory or pharmaceutical documents</option>
+          <option>Medical device or IFU</option>
+          <option>Publications or medical communications</option>
+          <option>Other / not sure</option>
+        </select></div>
+      <div class="field"><label for="qq-deadline">Deadline <span class="opt">(optional)</span></label><input id="qq-deadline" name="deadline" type="date"></div>
+    </div>
+    <p class="consent">We use these details only to reply to your request. See our <a href="../privacy/">privacy notice</a>. Confidential files are not accepted on this form.</p>
+    <button class="btn btn-p" type="submit">Get my quote</button>
+    <p class="fnote" id="qq-note">Please do not attach files here. We will reply from projects@latinlink.com with a secure way to send them. If the form cannot be sent, your email app opens a message to that address instead.</p>
+    <p aria-live="polite" class="status" id="qq-status" role="status"></p>
+  </form>
+</section>
 
 </div></section>
 <section class="sec faq-sec"><div class="wrap"><h2>Questions we are often asked</h2><div class="faq"><details><summary>Where do I send files?</summary><p>Do not attach confidential files to the form. We reply from projects@latinlink.com with a secure way to send them.</p></details><details><summary>Who replies?</summary><p>The Latin Link Projects Team, from projects@latinlink.com.</p></details></div></div></section>
 </article>
 </main>
-<section class="pre-ft" aria-label="Get in touch"><div class="wrap pre-ft-in"><p><b>Have a document ready?</b> Email projects@latinlink.com for a free quote. Do not send confidential files until we reply.</p><div class="cta-row"><a class="btn btn-p" href="../#quote">Request a quote</a></div></div></section>
+<section class="pre-ft" aria-label="Get in touch"><div class="wrap pre-ft-in"><p><b>Have a document ready?</b> Email projects@latinlink.com for a free quote. Do not send confidential files until we reply.</p><div class="cta-row"><a class="btn btn-p" href="#quick-quote">Request a quote</a></div></div></section>
 <footer class="ft">
  <div class="wrap">
   <div class="fgr">

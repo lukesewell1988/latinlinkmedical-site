@@ -39,7 +39,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://latinlinkmedical.com/"},{"@type":"ListItem","position":2,"name":"About Latin Link & governance","item":"https://latinlinkmedical.com/about/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who is Latin Link?","acceptedAnswer":{"@type":"Answer","text":"Latin Link is a trading name of Language Partners Ltd, a company based in London, United Kingdom. Founded by linguists and scientists, our team has specialised in medical and clinical translation for over 15 years, working for pharmaceutical and biotech sponsors, CROs, clinical research sites, medical device companies and medical publishers."}},{"@type":"Question","name":"What is the legal entity behind Latin Link?","acceptedAnswer":{"@type":"Answer","text":"Latin Link is a trading name of Language Partners Ltd, 12 Hammersmith Grove, London W6 7AP, United Kingdom."}},{"@type":"Question","name":"How long has Latin Link specialised in medical translation?","acceptedAnswer":{"@type":"Answer","text":"Our team has specialised in medical and clinical translation for over 15 years."}},{"@type":"Question","name":"Who will manage my project?","acceptedAnswer":{"@type":"Answer","text":"A dedicated project management team and account manager, who brief the linguists, manage versions and deliveries, and are your single point of contact."}},{"@type":"Question","name":"Can we audit your process or sign a quality agreement?","acceptedAnswer":{"@type":"Answer","text":"Yes. We are happy to complete supplier questionnaires, discuss our workflow with your quality team and work under your NDA."}},{"@type":"Question","name":"How do I contact you?","acceptedAnswer":{"@type":"Answer","text":"Email the Latin Link Projects Team at projects@latinlink.com or call +44 (0)20 3286 4122."}}]}</script>
 <script src="../assets/theme-init.js"></script>
-<link rel="stylesheet" href="../assets/site.css?v=20261211a">
+<link rel="stylesheet" href="../assets/site.css?v=20261211d">
 <script src="../assets/analytics.js?v=20261211c" defer></script>
 <script src="../assets/site.js?v=20261211c" defer></script>
 </head>
@@ -64,7 +64,7 @@
     <li><a href="../insights/">Insights</a></li>
     <li><a href="../about-governance/">About</a></li>
    </ul>
-   <a class="btn btn-p btn-sm" href="../#quote">Request a quote</a>
+   <a class="btn btn-p btn-sm" href="#quick-quote">Request a quote</a>
   </nav>
  </div>
 </header>
@@ -77,10 +77,50 @@
    <div>
     <h1 id="ph-h">About Latin Link &amp; governance</h1>
     <p class="sub">A London-based team of linguists, scientists and project managers, specialising in medical and clinical translation for over 15 years. We lead with expert translation and independent review, and we stay accountable for every document we deliver.</p>
-    <div class="cta-row"><a class="btn btn-p" href="../#quote">Request a free quote <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="btn btn-o" href="mailto:projects@latinlink.com"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg> projects@latinlink.com</a></div>
+    <div class="cta-row"><a class="btn btn-p" href="#quick-quote">Request a free quote <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="btn btn-o" href="mailto:projects@latinlink.com"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg> projects@latinlink.com</a></div>
    </div>
   </div>
  </div>
+</section>
+<section class="quickquote" id="quick-quote" aria-labelledby="qq-h">
+  <h2 id="qq-h">Quick quote</h2>
+  <p class="qq-sub">Free, no obligation. We reply with scope, languages and a delivery date. No rates on this form.</p>
+  <form id="quick-quote-form" action="https://formspree.io/f/xzegeggd" method="post" data-endpoint="https://formspree.io/f/xzegeggd" data-mailto="projects@latinlink.com">
+    <input type="hidden" name="form-name" value="quick-quote">
+    <input type="hidden" name="_subject" value="Quick quote request — latinlinkmedical.com">
+    <input type="hidden" name="page" value="">
+    <p aria-hidden="true" class="hp"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+    <div class="fgrid">
+      <div class="field"><label for="qq-name">Name</label><input id="qq-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="qq-email">Work email</label><input id="qq-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field full"><label for="qq-company">Company</label><input id="qq-company" name="company" type="text" autocomplete="organization" required></div>
+      <fieldset class="field full"><legend>Languages <span class="opt">(choose any)</span></legend>
+        <div class="chips">
+          <label><input type="checkbox" name="languages" value="Spanish (Spain)"> Spanish (Spain)</label>
+          <label><input type="checkbox" name="languages" value="Spanish (Latin America)"> Spanish (Latin America)</label>
+          <label><input type="checkbox" name="languages" value="Brazilian Portuguese"> Brazilian Portuguese</label>
+          <label><input type="checkbox" name="languages" value="European Portuguese"> European Portuguese</label>
+          <label><input type="checkbox" name="languages" value="Into English"> Into English</label>
+          <label><input type="checkbox" name="languages" value="French or Italian"> French or Italian</label>
+          <label><input type="checkbox" name="languages" value="Other European or Asian"> Other European or Asian</label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="qq-doc">What needs translating?</label>
+        <select id="qq-doc" name="doctype" required>
+          <option value="">Select…</option>
+          <option>Clinical trial documents</option>
+          <option>Regulatory or pharmaceutical documents</option>
+          <option>Medical device or IFU</option>
+          <option>Publications or medical communications</option>
+          <option>Other / not sure</option>
+        </select></div>
+      <div class="field"><label for="qq-deadline">Deadline <span class="opt">(optional)</span></label><input id="qq-deadline" name="deadline" type="date"></div>
+    </div>
+    <p class="consent">We use these details only to reply to your request. See our <a href="../privacy/">privacy notice</a>. Confidential files are not accepted on this form.</p>
+    <button class="btn btn-p" type="submit">Get my quote</button>
+    <p class="fnote" id="qq-note">Please do not attach files here. We will reply from projects@latinlink.com with a secure way to send them. If the form cannot be sent, your email app opens a message to that address instead.</p>
+    <p aria-live="polite" class="status" id="qq-status" role="status"></p>
+  </form>
 </section>
 <section class="sec define-s" aria-labelledby="def-h">
  <div class="wrap"><div class="define rv"><h2 id="def-h">Who is Latin Link?</h2><p>Latin Link is a trading name of Language Partners Ltd, a company based in London, United Kingdom. Founded by linguists and scientists, our team has specialised in medical and clinical translation for over 15 years, working for pharmaceutical and biotech sponsors, CROs, clinical research sites, medical device companies and medical publishers.</p><p>Latin Link is a member of the American Translators Association (ATA), the European Language Industry Association (ELIA) and the Institute of Translation and Interpreting (ITI).</p></div></div>
@@ -105,7 +145,7 @@
     <li><div><h3>Specialism</h3><p>Medical, clinical, regulatory and life-science translation, 15+ years</p></div></li>
     <li><div><h3>Contact</h3><p><a href="mailto:projects@latinlink.com">projects@latinlink.com</a><br><a href="tel:+442032864122">+44 (0)20 3286 4122</a></p></div></li>
    </ul>
-   <a class="btn btn-n btn-block" href="../#quote">Start a quote</a>
+   <a class="btn btn-n btn-block" href="#quick-quote">Start a quote</a>
   </aside>
  </div>
 </section>
@@ -132,7 +172,7 @@
 <section class="pre-ft" aria-label="Get in touch">
  <div class="wrap pre-ft-in">
   <p><b>Have a document ready?</b> Send it for a free, no-obligation quote.</p>
-  <div class="cta-row"><a class="btn btn-p" href="../#quote">Request a quote <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="btn btn-o" href="tel:+442032864122"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> +44 (0)20 3286 4122</a></div>
+  <div class="cta-row"><a class="btn btn-p" href="#quick-quote">Request a quote <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="btn btn-o" href="tel:+442032864122"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> +44 (0)20 3286 4122</a></div>
  </div>
 </section>
 <footer class="ft">
