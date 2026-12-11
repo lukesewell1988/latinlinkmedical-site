@@ -1,0 +1,11 @@
+# Draft only. This workflow does not run. Luke must approve IndexNow before anyone enables it.
+# Do not point it at a preview host. Preview repos disallow crawling and must not ping IndexNow.
+name: IndexNow
+on:
+  workflow_dispatch:
+jobs:
+  submit:
+    if: false
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "IndexNow workflow is disabled."

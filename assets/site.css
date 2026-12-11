@@ -847,3 +847,14 @@ h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
 @media (prefers-color-scheme:dark){
  :root:not([data-theme]) ::selection{background:#3A3832;color:var(--head)}
 }
+.quickquote{margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--line);max-width:36rem}
+.quickquote h2{font-family:var(--fh);font-size:1.35rem!important;font-weight:500;letter-spacing:-.012em;margin:0 0 8px}
+.quickquote .qq-sub{color:var(--mute);margin:0 0 var(--s3)}
+.logo-hold{border:1px dashed var(--line);padding:var(--s4) var(--s3);max-width:40rem}
+.logo-hold h2{font-size:var(--fs-title)!important}
+.where{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.where a{color:var(--head);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.where a:hover{border-bottom-color:var(--head)}
+.prose-page .wrap{max-width:46rem}
+.prose-page h2{margin-top:1.6em}
+.note-flag{font-size:var(--fs-ui);color:var(--mute);border-left:1px solid var(--head);padding-left:var(--s3)}
