@@ -143,7 +143,7 @@
         if (!r.ok) throw new Error('send failed');
         form.reset();
         status.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.';
-        if (window.llEvent) window.llEvent('generate_lead', { method: 'formspree' });
+        if (window.llEvent) window.llEvent('generate_lead', { form_id: 'quote', page_path: location.pathname });
       })
       .catch(function () { openMail(); });
   });
@@ -176,7 +176,7 @@
       if (!endpoint || endpoint.indexOf('FORMSPREE_ID_TODO') !== -1) { qqMail(); return; }
       if (qqStatus) qqStatus.textContent = 'Sending…';
       fetch(endpoint, { method: 'POST', body: new FormData(qq), headers: { 'Accept': 'application/json' } })
-        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; if (window.llEvent) window.llEvent('generate_lead', { method: 'formspree' }); })
+        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; if (window.llEvent) window.llEvent('generate_lead', { form_id: 'quick_quote', page_path: location.pathname }); })
         .catch(qqMail);
     });
   }
@@ -361,7 +361,7 @@
   d.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="mailto:projects@latinlink.com"]');
     if (!a) return;
-    window.llEvent('contact_email_click', { method: 'mailto' });
+    window.llEvent('contact_email_click');
   });
 
   /* Hairline only. It does not cover the page, and it removes itself. */

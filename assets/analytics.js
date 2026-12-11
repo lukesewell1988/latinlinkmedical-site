@@ -1,7 +1,5 @@
-/* GA4 stays off until Luke supplies a measurement ID.
-   Set LL_GA_ID to a G- ID and this file loads gtag. An empty value
-   does not request Google and does not send events. */
-window.LL_GA_ID = "";
+/* GA4 for latinlinkmedical.com. Events must not include names, emails or message text. */
+window.LL_GA_ID = "G-4D92P6MFMB";
 
 (function () {
   var id = window.LL_GA_ID || "";
@@ -15,7 +13,11 @@ window.LL_GA_ID = "";
     ad_personalization: "denied"
   });
   window.gtag("js", new Date());
-  window.gtag("config", id, { anonymize_ip: true, allow_google_signals: false });
+  window.gtag("config", id, {
+    anonymize_ip: true,
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
   var s = document.createElement("script");
   s.async = true;
   s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);

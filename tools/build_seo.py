@@ -189,8 +189,8 @@ def head(title, meta, path, schemas, depth):
 {blocks}
 <script src="{root}assets/theme-init.js"></script>
 <link rel="stylesheet" href="{root}assets/site.css?v=20261211a">
-<script src="{root}assets/analytics.js?v=20261211b" defer></script>
-<script src="{root}assets/site.js?v=20261211b" defer></script>
+<script src="{root}assets/analytics.js?v=20261211c" defer></script>
+<script src="{root}assets/site.js?v=20261211c" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
