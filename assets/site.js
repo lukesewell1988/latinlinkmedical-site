@@ -1,4 +1,5 @@
-/* Latin Link: small progressive enhancements. No trackers, no external calls. */
+/* Latin Link: small progressive enhancements.
+   GA4 loads only when assets/analytics.js sets a real G- measurement ID. */
 (function () {
   var d = document;
   d.documentElement.classList.remove('no-js');
@@ -18,15 +19,42 @@
   }
 
 
-  /* Services mega-menu (click/tap; hover and focus handled in CSS on desktop) */
-  var mt = d.querySelector('.mega-t'), mg = d.getElementById('mega');
-  if (mt && mg) {
-    mt.addEventListener('click', function () {
-      var o = mt.getAttribute('aria-expanded') === 'true';
-      mt.setAttribute('aria-expanded', String(!o)); mg.classList.toggle('open', !o);
+  /* Mega-menus (click/tap; hover and focus handled in CSS on desktop) */
+  var megas = d.querySelectorAll('.mega-t');
+  if (megas.length) {
+    megas.forEach(function (mt) {
+      var mg = d.getElementById(mt.getAttribute('aria-controls'));
+      if (!mg) return;
+      mt.addEventListener('click', function () {
+        var o = mt.getAttribute('aria-expanded') === 'true';
+        megas.forEach(function (other) {
+          other.setAttribute('aria-expanded', 'false');
+          var panel = d.getElementById(other.getAttribute('aria-controls'));
+          if (panel) panel.classList.remove('open');
+        });
+        mt.setAttribute('aria-expanded', String(!o));
+        mg.classList.toggle('open', !o);
+      });
     });
-    d.addEventListener('click', function (e) { if (!e.target.closest('.has-mega')) { mt.setAttribute('aria-expanded', 'false'); mg.classList.remove('open'); } });
-    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && mg.classList.contains('open')) { mt.setAttribute('aria-expanded', 'false'); mg.classList.remove('open'); mt.focus(); } });
+    d.addEventListener('click', function (e) {
+      if (e.target.closest('.has-mega')) return;
+      megas.forEach(function (mt) {
+        mt.setAttribute('aria-expanded', 'false');
+        var panel = d.getElementById(mt.getAttribute('aria-controls'));
+        if (panel) panel.classList.remove('open');
+      });
+    });
+    d.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      megas.forEach(function (mt) {
+        var panel = d.getElementById(mt.getAttribute('aria-controls'));
+        if (panel && panel.classList.contains('open')) {
+          mt.setAttribute('aria-expanded', 'false');
+          panel.classList.remove('open');
+          mt.focus();
+        }
+      });
+    });
   }
   var hd = d.querySelector('.hd');
   if (hd) window.addEventListener('scroll', function () { hd.classList.toggle('scrolled', window.scrollY > 40); }, { passive: true });
@@ -102,10 +130,11 @@
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (form.elements['bot-field'] && form.elements['bot-field'].value) return; /* honeypot */
+    var honey = form.querySelector('input[name="_gotcha"], input[name="bot-field"]');
+    if (honey && honey.value) return;
     if (!form.checkValidity()) { form.reportValidity(); return; }
-    var endpoint = form.getAttribute('data-endpoint');
-    if (!endpoint) { openMail(); return; }
+    var endpoint = form.getAttribute('data-endpoint') || '';
+    if (!endpoint || endpoint.indexOf('FORMSPREE_ID_TODO') !== -1) { openMail(); return; }
     var data = new FormData(form);
     data.set('languages', langs());
     status.textContent = 'Sending…';
@@ -113,11 +142,43 @@
       .then(function (r) {
         if (!r.ok) throw new Error('send failed');
         form.reset();
-        status.textContent = 'Thank you. Your request has been sent and we will reply shortly.';
+        status.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.';
+        if (window.llEvent) window.llEvent('generate_lead', { method: 'formspree' });
       })
       .catch(function () { openMail(); });
   });
 
+  }
+
+  /* Quick Quote posts to Formspree. Mailto is the fallback when that request fails, or when the endpoint is still the placeholder. */
+  var qq = d.getElementById('quick-quote-form');
+  if (qq) {
+    var pageField = qq.querySelector('input[name="page"]');
+    if (pageField) pageField.value = location.pathname;
+    var qqStatus = d.getElementById('qq-status');
+    qq.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var honey = qq.querySelector('input[name="_gotcha"]');
+      if (honey && honey.value) return;
+      if (!qq.checkValidity()) { qq.reportValidity(); return; }
+      var endpoint = qq.getAttribute('data-endpoint') || '';
+      function qqMail() {
+        var to = qq.getAttribute('data-mailto') || 'projects@latinlink.com';
+        var fd = new FormData(qq);
+        var langs = [];
+        qq.querySelectorAll('input[name="languages"]:checked').forEach(function (c) { langs.push(c.value); });
+        var lines = ['Hello Latin Link team,', '', 'Quick quote request from ' + (fd.get('page') || location.pathname), '',
+          'Name: ' + (fd.get('name') || ''), 'Work email: ' + (fd.get('email') || ''), 'Company: ' + (fd.get('company') || ''),
+          'Languages: ' + (langs.join(', ') || '-'), 'Document type: ' + (fd.get('doctype') || '-'), 'Deadline: ' + (fd.get('deadline') || '-'), ''];
+        window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Quick quote request — latinlinkmedical.com') + '&body=' + encodeURIComponent(lines.join('\r\n'));
+        if (qqStatus) qqStatus.textContent = 'Your email app should open a message to projects@latinlink.com. If it does not, email that address directly. Please do not attach confidential files until we reply.';
+      }
+      if (!endpoint || endpoint.indexOf('FORMSPREE_ID_TODO') !== -1) { qqMail(); return; }
+      if (qqStatus) qqStatus.textContent = 'Sending…';
+      fetch(endpoint, { method: 'POST', body: new FormData(qq), headers: { 'Accept': 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; if (window.llEvent) window.llEvent('generate_lead', { method: 'formspree' }); })
+        .catch(qqMail);
+    });
   }
 
   /* Newsletter form: same mailto pattern as the quote form, no storage on this site. */
@@ -290,6 +351,18 @@
       }
     });
   }
+
+  /* generate_lead and contact_email_click. No names, emails or message text. */
+  window.llEvent = function (name, params) {
+    var id = window.LL_GA_ID || '';
+    if (!/^G-[A-Z0-9]+$/.test(id) || typeof window.gtag !== 'function') return;
+    window.gtag('event', name, params || {});
+  };
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="mailto:projects@latinlink.com"]');
+    if (!a) return;
+    window.llEvent('contact_email_click', { method: 'mailto' });
+  });
 
   /* Hairline only. It does not cover the page, and it removes itself. */
   if (!reduce) {

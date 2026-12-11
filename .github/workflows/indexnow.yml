@@ -1,0 +1,14 @@
+# Manual only. Pings IndexNow for latinlinkmedical.com after a live deploy.
+# Do not point it at a preview host.
+name: IndexNow
+on:
+  workflow_dispatch:
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Submit sitemap URLs
+        env:
+          INDEXNOW_ENABLED: "yes"
+        run: sh tools/submit-indexnow.sh

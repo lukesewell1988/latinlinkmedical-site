@@ -1,0 +1,8 @@
+{
+  "origin": "https://latinlinkmedical.com",
+  "cutoverOrigin": "https://latinlink.com",
+  "name": "Latin Link",
+  "email": "projects@latinlink.com",
+  "formspree": "https://formspree.io/f/xzegeggd",
+  "cutover": "One-line switch: set origin to the value of cutoverOrigin, then run python3 tools/apply_origin.py. That rewrites canonicals, og:url, sitemap locs, llms.txt, llms-full.txt, JSON-LD @id and url, robots Sitemap, and the IndexNow host. It does not change DNS, the projects@latinlink.com address, or links to www.latinlink.com."
+}

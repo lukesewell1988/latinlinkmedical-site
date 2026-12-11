@@ -5,7 +5,7 @@
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
   Strict-Transport-Security: max-age=31536000
-  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' https://gc.zgo.at; font-src 'self'; connect-src 'self' https://formspree.io https://latinlinkmedical.goatcounter.com; form-action 'self' mailto: https://formspree.io; frame-ancestors 'none'; base-uri 'self'
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' https://gc.zgo.at https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://formspree.io https://latinlinkmedical.goatcounter.com https://www.google-analytics.com https://region1.google-analytics.com; form-action 'self' mailto: https://formspree.io; frame-ancestors 'none'; base-uri 'self'
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
