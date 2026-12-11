@@ -1,0 +1,10 @@
+Design refresh 2 Dec 2026 - inspiration and licences
+
+Nothing was copied, downloaded or cloned from the resources below. They informed ideas only. All code, copy and icon treatments in this refresh are original to this site.
+- Motion in Design (motionin.design): physics-led, one-idea-per-section motion. Its sections are paid prompt/spec files (some free), so none were used.
+- Modulify templates (modulify.ai/templates): layout and pacing references only. Cloning needs an account, so none was cloned.
+- Landddding (landdding.com): curated gallery, viewed for patterns only. Each design belongs to its own author.
+- Wedoflow (wedoflow.com): paid Webflow templates. Bento-grid pattern observed only.
+- Wonderlist (wonderlist.design): paid Figma designs. Not used.
+- Iconly (iconly.pro): paid icon set. Not used; icon tiles are restyled with the site's own existing SVG symbols (1.5 stroke, duotone tile).
+Typography, December 2026: Source Serif 4 (Adobe, SIL OFL 1.1) for headlines, Geist and Geist Mono (Vercel, SIL OFL 1.1) for text and UI, Manrope semibold (Mikhail Sharanda, SIL OFL 1.1, weight 600 only) for the wordmark. Self-hosted from the upstream OFL files. Inter and Jost (SIL OFL) remain in assets/fonts from an earlier version and are not used by the current stylesheet. Photography unchanged: see assets/img/PHOTO-SOURCES.txt.
