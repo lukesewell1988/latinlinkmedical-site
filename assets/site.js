@@ -1,4 +1,5 @@
-/* Latin Link: small progressive enhancements. No trackers, no external calls. */
+/* Latin Link: small progressive enhancements.
+   GA4 loads only when assets/analytics.js sets a real G- measurement ID. */
 (function () {
   var d = document;
   d.documentElement.classList.remove('no-js');
@@ -142,6 +143,7 @@
         if (!r.ok) throw new Error('send failed');
         form.reset();
         status.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.';
+        if (window.llEvent) window.llEvent('generate_lead', { method: 'formspree' });
       })
       .catch(function () { openMail(); });
   });
@@ -174,7 +176,7 @@
       if (!endpoint || endpoint.indexOf('FORMSPREE_ID_TODO') !== -1) { qqMail(); return; }
       if (qqStatus) qqStatus.textContent = 'Sending…';
       fetch(endpoint, { method: 'POST', body: new FormData(qq), headers: { 'Accept': 'application/json' } })
-        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; })
+        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; if (window.llEvent) window.llEvent('generate_lead', { method: 'formspree' }); })
         .catch(qqMail);
     });
   }
@@ -349,6 +351,18 @@
       }
     });
   }
+
+  /* generate_lead and contact_email_click. No names, emails or message text. */
+  window.llEvent = function (name, params) {
+    var id = window.LL_GA_ID || '';
+    if (!/^G-[A-Z0-9]+$/.test(id) || typeof window.gtag !== 'function') return;
+    window.gtag('event', name, params || {});
+  };
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="mailto:projects@latinlink.com"]');
+    if (!a) return;
+    window.llEvent('contact_email_click', { method: 'mailto' });
+  });
 
   /* Hairline only. It does not cover the page, and it removes itself. */
   if (!reduce) {

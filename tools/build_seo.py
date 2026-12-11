@@ -187,9 +187,10 @@ def head(title, meta, path, schemas, depth):
 <link rel="preload" href="{root}assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{root}assets/fonts/manrope-600-latin.woff2" as="font" type="font/woff2" crossorigin>
 {blocks}
-<script>(function(){{try{{var t=localStorage.getItem('ll-theme');if(t!=='light'&&t!=='dark'){{t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}}document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}}})()</script>
+<script src="{root}assets/theme-init.js"></script>
 <link rel="stylesheet" href="{root}assets/site.css?v=20261211a">
-<script src="{root}assets/site.js?v=20261211a" defer></script>
+<script src="{root}assets/analytics.js?v=20261211b" defer></script>
+<script src="{root}assets/site.js?v=20261211b" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

@@ -27,7 +27,7 @@ known = ["https://latinlinkmedical.com", "https://latinlink.com"]
 if target not in known:
     raise SystemExit(f"origin {target} is not a known cutover host")
 
-suffixes = {".html", ".xml", ".txt"}
+suffixes = {".html", ".xml", ".txt", ".csv"}
 changed = []
 for path in ROOT.rglob("*"):
     if path.suffix not in suffixes or any(p.startswith(".") for p in path.parts):
