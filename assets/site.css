@@ -108,7 +108,7 @@ a:hover{color:var(--head)}
 .hd .wrap{display:flex;align-items:center;gap:var(--s2);height:var(--hd)}
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--head);margin-right:auto}
 .logo svg{width:22px;height:22px;flex:0 0 auto;color:var(--mark);display:block}
-.logo b{display:block;font-family:var(--fw);font-weight:600;letter-spacing:-.02em;font-size:16.5px;line-height:1;text-transform:none}
+.logo b{display:block;font-family:var(--fw);font-weight:600;letter-spacing:-.02em;font-size:20px;line-height:1;text-transform:none}
 .theme-t,.nav-t{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:none;border:1px solid var(--line);border-radius:10px;height:42px;color:var(--head);cursor:pointer;font:500 1rem var(--fb);transition:background-color .2s,border-color .2s}
 .theme-t{width:42px;padding:0}
 .theme-t:hover,.nav-t:hover{background:var(--alt);border-color:var(--field-line)}
@@ -657,7 +657,7 @@ h3,.faq summary,.person .nm,.form h3{font-family:var(--fh);font-weight:500;lette
 .hd.scrolled{box-shadow:none}
 .logo{gap:9px}
 .logo svg{width:22px;height:22px;color:var(--mark)}
-.logo b{font-family:var(--fw);font-weight:600;font-size:16.5px!important;letter-spacing:-.02em;text-transform:none;white-space:nowrap;line-height:1}
+.logo b{font-family:var(--fw);font-weight:600;font-size:20px!important;letter-spacing:-.02em;text-transform:none;white-space:nowrap;line-height:1}
 .nav-l>li:has(>a[href$="#sectors"]){display:none}
 .theme-t,.nav-t{border-radius:0;height:44px}
 .theme-t{border-color:transparent;width:44px}
@@ -780,7 +780,7 @@ h3,.faq summary,.person .nm,.form h3{font-family:var(--fh);font-weight:500;lette
  .nav{position:fixed;inset:var(--hd) 0 0 0;z-index:60;padding:12px clamp(24px,4vw,40px) 32px;border-radius:0}
  .nav-l>li>a,.mega-t{font-size:var(--fs-title)!important;border-bottom:0;padding:14px 0;font-family:var(--fh)}
  .mg-l b{font-size:var(--fs-body)!important;font-family:var(--fh)}
- .logo b{letter-spacing:-.02em;font-size:16.5px!important}
+ .logo b{letter-spacing:-.02em;font-size:20px!important}
  .hero-in{padding-top:28px;padding-bottom:20px}
  .about .media img{height:auto;max-height:420px;aspect-ratio:3/2}
 }
@@ -839,7 +839,7 @@ h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
 .lens-seg button{border-radius:6px}
 .logo,.logo:hover{color:var(--head)}
 .logo svg{color:var(--mark)}
-.logo b{font-family:var(--fw);font-weight:600;font-size:16.5px!important;letter-spacing:-.02em;text-transform:none;line-height:1}
+.logo b{font-family:var(--fw);font-weight:600;font-size:20px!important;letter-spacing:-.02em;text-transform:none;line-height:1}
 .ft .logo,.ft .logo:hover{color:var(--on-panel)}
 .ft .logo svg{color:var(--mark-on-dark)}
 .lg-h,.ft h2,.ins-meta,.crumbs,.svc-for{letter-spacing:.01em;font-weight:400}
@@ -848,7 +848,7 @@ h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
 [data-theme="dark"] ::selection{background:#3A3832;color:var(--head)}
 @media (max-width:979px){
  .nav-l>li>a,.mega-t{font-family:var(--fb);font-weight:500;font-size:var(--fs-sub)!important;letter-spacing:0;line-height:1.35}
- .logo b{letter-spacing:-.02em;font-size:16.5px!important;font-weight:600}
+ .logo b{letter-spacing:-.02em;font-size:20px!important;font-weight:600}
  .logo svg{width:20px;height:20px}
 }
 @media (prefers-color-scheme:dark){
@@ -865,6 +865,7 @@ h2{line-height:1.2!important;font-weight:500;letter-spacing:-.012em}
 .prose-page h2{margin-top:1.6em}
 .note-flag{font-size:var(--fs-ui);color:var(--mute);border-left:1px solid var(--head);padding-left:var(--s3)}
 
-/* B2 linked-rings logo mark */
+/* B2 linked-rings logo: mark 28px with the B2 wordmark (Manrope 600, 20px, -0.02em) */
 .logo svg.lm{width:28px;height:28px}
+.logo b{font-size:20px!important;font-weight:600;letter-spacing:-.02em}
 @media (max-width:979px){.logo svg.lm{width:26px;height:26px}}
