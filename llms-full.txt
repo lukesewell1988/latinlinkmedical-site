@@ -153,6 +153,10 @@ A: Use the quote form, email the Latin Link Projects Team or send files through 
 - Reliable delivery: Teams across several time zones and a clear delivery plan agreed with you at the start of every project.
 
 ## Insights
+- Sworn translation in Brazil for clinical and regulatory documents: https://latinlinkmedical.com/insights/sworn-translation-brazil-clinical-regulatory-documents/
+  When a clinical or regulatory file for Brazil needs a tradução juramentada, who may sign it, how long the step takes, and how it differs from a UK certified or notarised translation.
+- Portuguese language requirements for ANVISA submissions: https://latinlinkmedical.com/insights/anvisa-translation-requirements/
+  What ANVISA’s own pages say about Portuguese for medicine leaflets and labels, device instructions for use, and clinical trial dossiers, and where a sworn translation is a separate step.
 - ISO 17100-aligned workflows and Certificates of Translation Accuracy: what clinical buyers should ask for: https://latinlinkmedical.com/insights/iso-17100-aligned-translation-certificates-of-accuracy/
   Sponsors, CROs and sites are often asked to show that a translated document is accurate. An ISO 17100-aligned workflow and a signed Certificate of Translation Accuracy answer that question together, but only if you know what each one covers.
 - Managing multi-country ICF and protocol updates without version drift: https://latinlinkmedical.com/insights/multi-country-icf-protocol-amendment-translation/

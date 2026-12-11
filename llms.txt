@@ -23,6 +23,8 @@ Key facts:
 - [About & governance](https://latinlinkmedical.com/about-governance/): Language Partners Ltd trading as Latin Link, London; team, project management and accountability.
 
 ## Insights
+- [Sworn translation in Brazil for clinical and regulatory documents](https://latinlinkmedical.com/insights/sworn-translation-brazil-clinical-regulatory-documents/)
+- [Portuguese language requirements for ANVISA submissions](https://latinlinkmedical.com/insights/anvisa-translation-requirements/)
 - [Translating IFUs and labelling under EU MDR and IVDR](https://latinlinkmedical.com/insights/eu-mdr-ivdr-ifu-labelling-translation/)
 - [Insights](https://latinlinkmedical.com/insights/): practical notes on clinical, regulatory and medical device translation.
 - [ISO 17100-aligned workflows and Certificates of Translation Accuracy: what clinical buyers should ask for](https://latinlinkmedical.com/insights/iso-17100-aligned-translation-certificates-of-accuracy/)
@@ -63,3 +65,5 @@ Key facts:
 - https://latinlinkmedical.com/contact/
 - https://latinlinkmedical.com/about/
 - https://latinlinkmedical.com/insights/colombia-s-growing-pharmaceutical-market/
+- https://latinlinkmedical.com/insights/sworn-translation-brazil-clinical-regulatory-documents/
+- https://latinlinkmedical.com/insights/anvisa-translation-requirements/
