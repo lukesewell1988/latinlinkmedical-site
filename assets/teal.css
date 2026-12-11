@@ -1,0 +1,81 @@
+/* Option 2 "Deep Teal Field" visual system (preview). Layered over site.css. Approved by Luke 11 Dec 2026. */
+:root,[data-theme="light"]{
+ --fh:"LL Sans",Geist,"Segoe UI",sans-serif;--fb:"LL Sans",Geist,"Segoe UI",sans-serif;
+ --bg:#FFFFFF;--alt:#EEF6F8;--surface:#FFFFFF;--ink:#0E1A1D;--soft:#2C3B3F;--mute:#55666A;--line:#DCE5E7;--head:#0E1A1D;
+ --link:#0A4552;--mark:#0A4552;--mark-on-dark:#B7DCE6;--tint:#EEF6F8;--field:#FFFFFF;--field-line:#7E9196;
+ --accent:#0A4552;--accent-lt:#0A4552;--on-accent:#FFFFFF;
+ --panel:#0A4552;--panel-2:#07323C;--on-panel:#FFFFFF;--on-panel-mute:#B7DCE6;--panel-line:rgba(183,220,230,.28);
+ --btn-n:#0A4552;--btn-n-ink:#FFFFFF;--r:12px;--r-lg:16px;--max:1240px}
+[data-theme="dark"]{--fh:"LL Sans",Geist,sans-serif;--fb:"LL Sans",Geist,sans-serif;--bg:#061F25;--alt:#0A2C34;--surface:#0C323B;--line:#1C4650;--accent:#FFFFFF;--on-accent:#07323C;--panel:#0A4552;--panel-2:#041A1F;--link:#B7DCE6;--on-panel-mute:#B7DCE6}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--fh:"LL Sans",Geist,sans-serif;--fb:"LL Sans",Geist,sans-serif;--bg:#061F25;--alt:#0A2C34;--surface:#0C323B;--line:#1C4650;--accent:#FFFFFF;--on-accent:#07323C;--panel:#0A4552;--panel-2:#041A1F}}
+html body{font-family:var(--fb)}
+html body h1,html body h2,html body h3{font-family:var(--fh)!important;font-weight:600!important;letter-spacing:-.03em!important}
+html body h1{line-height:1.0!important;letter-spacing:-.04em!important}
+html body h2{line-height:1.08}
+/* buttons: pills */
+html body .btn{border-radius:999px!important;font-weight:600!important;padding:14px 24px!important}
+html body .btn-p{background:var(--accent)!important;color:var(--on-accent)!important;border-color:var(--accent)!important}
+html body .btn-o{background:transparent!important;color:var(--accent)!important;border:1.5px solid var(--accent)!important}
+/* header on the teal field */
+html body .hd{background:#0A4552!important;border-bottom:1px solid rgba(183,220,230,.18)!important;color:#fff}
+html body .hd .logo,html body .hd .logo b{color:#fff!important}
+@media (min-width:980px){html body .hd .nav-l>li>a,html body .hd .mega-t{color:#DDEFF3!important}
+ html body .hd .nav-l>li>a:after{background:#B7DCE6!important}html body .hd .mega-t:hover{background:rgba(255,255,255,.08)!important}
+ html body .hd .nav>.btn,html body .hd .nav .btn{background:#fff!important;color:#07323C!important;border-color:#fff!important;padding:10px 18px!important}}
+html body .hd .nav-t{color:#fff!important;border-color:rgba(183,220,230,.45)!important}
+html body .hd .nav-t span,html body .hd .nav-t span:before,html body .hd .nav-t span:after{background:#fff}
+html body .hd .nav-t[aria-expanded="true"] span{background:transparent}
+html body .hd .theme-t{color:#fff!important}
+@media (max-width:979px){html body .hd .nav{background:#07323C!important}html body .hd .nav-l>li>a,html body .hd .mega-t{color:#fff!important;border-color:rgba(183,220,230,.2)!important}
+ html body .hd .mega,html body .hd .mg-l,html body .hd .mg-l b{background:transparent!important;color:#DDEFF3!important}
+ html body .hd .nav .btn{background:#fff!important;color:#07323C!important;border-color:#fff!important}}
+/* inner page hero: full teal field, big white type (Flatiron-style) */
+html body .phero{background:#0A4552!important;color:#B7DCE6!important;padding:clamp(40px,6vw,88px) 0 clamp(56px,7vw,104px)!important}
+html body .phero h1{color:#fff!important;font-size:clamp(2.5rem,1.4rem + 3.6vw,4.5rem)!important;max-width:16ch!important}
+html body .phero .sub,html body .phero p{color:#B7DCE6!important;font-size:clamp(1.0625rem,1rem + .35vw,1.3125rem)!important;max-width:40rem}
+html body .phero .crumbs,html body .phero .crumbs a{color:#B7DCE6!important}
+html body .phero .btn-p{background:#fff!important;color:#07323C!important;border-color:#fff!important}
+html body .phero .btn-o{color:#fff!important;border-color:rgba(183,220,230,.6)!important}
+html body .phero-lcp{display:none!important}
+html body .phero a:not(.btn){color:#fff}
+/* forms inside teal heroes keep a white sheet */
+html body .phero .quickquote{background:#fff!important;color:var(--ink)!important;border-radius:16px!important;padding:28px!important;margin-top:40px;max-width:760px}
+html body .phero .quickquote h2{color:var(--ink)!important}
+html body .phero .quickquote p,html body .phero .quickquote .qq-sub,html body .phero .quickquote .fnote,html body .phero .quickquote .consent{color:var(--mute)!important;font-size:.9375rem!important}
+html body .phero .quickquote .btn-p{background:#0A4552!important;color:#fff!important;border-color:#0A4552!important}
+html body .phero .quickquote a{color:#0A4552}
+html body input:not([type=checkbox]):not([type=radio]),html body select,html body textarea{border-radius:10px!important}
+/* logos strip: white, quiet */
+html body .logos{background:#fff!important;border-bottom:1px solid var(--line)}
+html body .lg-row img{filter:grayscale(1);opacity:.75}
+html body .lg-h{font-family:"LL Mono",monospace!important;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)!important}
+/* sections */
+html body .sec{background:var(--bg)}
+html body .sec.alt,html body .two-ways,html body .quality{background:var(--alt)!important}
+html body .pre-ft,html body .contact{background:#07323C!important}
+html body .contact h2{color:#fff!important}
+/* footer: deep teal */
+html body .ft{background:#07323C!important;color:#B7DCE6!important}
+html body .ft a{color:#fff!important}html body .ft .logo,html body .ft .logo b{color:#fff!important}
+/* cards: flatter, rounded */
+html body .who-i,html body .pil,html body .svc,html body .card{border-radius:14px}
+/* ---- Homepage (Option 2 layout) ---- */
+.t2-hero{background:#0A4552;color:#fff;overflow:hidden}
+.t2-hero .wrap{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.75fr);gap:56px;align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(64px,8vw,112px)}
+.t2-hero h1{color:#fff!important;font-size:clamp(2.5rem,1.1rem + 4vw,4.625rem)!important;line-height:1!important;letter-spacing:-.045em!important;max-width:none;margin:0 0 28px;text-wrap:pretty!important}
+.t2-hero .eyebrow{font:500 13px/1 "LL Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#B7DCE6;margin:0 0 22px}
+.t2-hero .sub{color:#B7DCE6;font-size:clamp(1.0625rem,1rem + .4vw,1.3125rem);line-height:1.55;max-width:36em;margin:0 0 36px}
+.t2-hero .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.t2-hero .btn-p{background:#fff!important;color:#07323C!important;border-color:#fff!important}
+.t2-hero .btn-o{color:#fff!important;border-color:rgba(183,220,230,.6)!important}
+.t2-hero .proof{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:48px 0 0;padding:20px 0 0;border-top:1px solid rgba(183,220,230,.28)}
+.t2-hero .proof li{display:flex;flex-direction:column;gap:4px;color:#B7DCE6;font-size:.9375rem}
+.t2-hero .proof .pf-k{color:#fff;font-weight:600}
+.t2-rings{width:100%;max-width:460px;justify-self:end;height:auto}
+.t2-rings text{font:500 12px "LL Mono",monospace;letter-spacing:.05em;fill:#B7DCE6}
+.t2-rings .on{fill:#fff}
+@media (max-width:979px){.t2-hero .wrap{grid-template-columns:1fr}.t2-rings{max-width:320px;justify-self:start}}
+@media (max-width:600px){.t2-rings{display:none}.t2-hero .proof{grid-template-columns:1fr;gap:12px}.t2-hero .btn{width:100%}}
+html body .hd .logo svg,html body .ft .logo svg{color:#B7DCE6!important}
+.t2-hero .sub{max-width:40em}
+@media (max-width:979px){html body .phero{padding-top:0!important}}

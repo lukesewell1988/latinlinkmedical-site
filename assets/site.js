@@ -169,14 +169,17 @@
         qq.querySelectorAll('input[name="languages"]:checked').forEach(function (c) { langs.push(c.value); });
         var lines = ['Hello Latin Link team,', '', 'Quick quote request from ' + (fd.get('page') || location.pathname), '',
           'Name: ' + (fd.get('name') || ''), 'Work email: ' + (fd.get('email') || ''), 'Company: ' + (fd.get('company') || ''),
-          'Languages: ' + (langs.join(', ') || '-'), 'Document type: ' + (fd.get('doctype') || '-'), 'Deadline: ' + (fd.get('deadline') || '-'), ''];
-        window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Quick quote request — latinlinkmedical.com') + '&body=' + encodeURIComponent(lines.join('\r\n'));
+          'Languages: ' + (langs.join(', ') || '-'), 'Document type: ' + (fd.get('doctype') || '-'), 'Deadline: ' + (fd.get('deadline') || '-')];
+        var skip = {'form-name':1,'_subject':1,'page':1,'_gotcha':1,'name':1,'email':1,'company':1,'languages':1,'doctype':1,'deadline':1};
+        fd.forEach(function (v, k) { if (!skip[k] && v) lines.push(k.replace(/_/g, ' ') + ': ' + v); });
+        lines.push('');
+        window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(fd.get('_subject') || 'Quick quote request — latinlinkmedical.com') + '&body=' + encodeURIComponent(lines.join('\r\n'));
         if (qqStatus) qqStatus.textContent = 'Your email app should open a message to projects@latinlink.com. If it does not, email that address directly. Please do not attach confidential files until we reply.';
       }
       if (!endpoint || endpoint.indexOf('FORMSPREE_ID_TODO') !== -1) { qqMail(); return; }
       if (qqStatus) qqStatus.textContent = 'Sending…';
       fetch(endpoint, { method: 'POST', body: new FormData(qq), headers: { 'Accept': 'application/json' } })
-        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; if (window.llEvent) window.llEvent('generate_lead', { form_id: 'quick_quote', page_path: location.pathname }); })
+        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; if (window.llEvent) window.llEvent('generate_lead', { form_id: (qq.querySelector('input[name="form_variant"]') ? 'sample_verification' : 'quick_quote'), form_variant: (qq.querySelector('input[name="form_variant"]') ? 'verification' : 'quote'), page_path: location.pathname }); })
         .catch(qqMail);
     });
   }

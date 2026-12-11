@@ -3,7 +3,7 @@
 > Latin Link is a specialist translation company founded by a group of linguists and scientists, trading name of Language Partners Ltd, 12 Hammersmith Grove, London W6 7AP, UK. Trusted specialists in scientific and medical translation: clinical trial, regulatory, pharmacovigilance, medical device, life-science, scientific and technical translation. Every project is translated by a native specialist and reviewed by a second linguist, in a workflow aligned with ISO 17100.
 
 Key facts:
-- 15 years translating for the clinical and pharmaceutical industry; based in London with teams across Europe and Latin America.
+- Latin Link works directly with pharma, biotech, CRO and medtech teams on regulated life sciences content, and verifies AI or machine-translated drafts with qualified reviewers, independent review and a named sign-off. Based in London with teams across Europe and Latin America.
 - Translators work only into their native language and only within their field; at least 5 years' translation experience plus pharmaceutical or clinical work experience; scientific translators hold a master's degree or PhD.
 - Languages: strongest medical teams into English (12 million+ English words a year), Spanish (European and Latin American) and Portuguese (European and Brazilian); strong French and Italian teams; coverage across all European and Asian languages as needed.
 - Medical linguists have clinical experience and 5+ years' translation experience. Signed Certificates of Translation Accuracy and back-translation with reconciliation available.
@@ -12,6 +12,10 @@ Key facts:
 - Contact: Latin Link Projects Team, projects@latinlink.com, +44 20 3286 4122.
 
 ## Services
+- [AI translation verification](https://latinlinkmedical.com/ai-translation-verification/): expert human verification and sign-off of AI or machine-translated regulated content, with a review record.
+- [Regulated documents](https://latinlinkmedical.com/regulated-documents/): translation and verification by document type.
+- [ICF translation](https://latinlinkmedical.com/icf-translation/): informed consent forms for clinical trials.
+- [Regulatory submission translation](https://latinlinkmedical.com/regulatory-submission-translation/): dossier text, product information and safety content.
 - [Clinical trial translation](https://latinlinkmedical.com/clinical-trial-translation/): protocols, ICFs, IBs, CSRs, CRFs, patient recruitment and Quality of Life instruments.
 - [Regulatory and Latin American submission translation](https://latinlinkmedical.com/regulatory-translation-latin-america/): dossiers, SmPCs, PILs, package inserts, PSURs and pharmacovigilance.
 - [Medical device translation](https://latinlinkmedical.com/medical-device-translation/): IFUs, DFUs, labelling, packaging and user manuals, including EU MDR and IVDR.
@@ -21,6 +25,7 @@ Key facts:
 - [Publications and medical communications translation](https://latinlinkmedical.com/medical-communications-translation/): journal manuscripts into English, medical education, brochures and presentations.
 
 ## Company
+- [How we use AI, and who is accountable](https://latinlinkmedical.com/how-we-use-ai/): expert-led AI use, independent review, named sign-off, confidentiality.
 - [Quality & compliance](https://latinlinkmedical.com/quality-compliance/): ISO 17100-aligned workflow, independent and specialist review, back-translation, Certificates of Translation Accuracy, confidentiality.
 - [Languages & regulatory markets](https://latinlinkmedical.com/languages-regulatory-markets/): core English, Spanish and Portuguese teams; French, Italian, European and Asian coverage; EMA, MHRA, FDA and Latin American regulators.
 - [About & governance](https://latinlinkmedical.com/about-governance/): Language Partners Ltd trading as Latin Link, London; team, project management and accountability.
