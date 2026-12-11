@@ -204,3 +204,9 @@ Contact remains projects@latinlink.com. The workflow is aligned with ISO 17100. 
 - https://latinlinkmedical.com/contact/
 - https://latinlinkmedical.com/about/
 - https://latinlinkmedical.com/insights/colombia-s-growing-pharmaceutical-market/
+- Scientific translator, Spanish: https://latinlinkmedical.com/spanish-scientific-translation/
+  Native Spanish scientific translators for Spain and Latin America, independent review, decimal separator and nomenclature handled by convention.
+- Scientific paper translation: https://latinlinkmedical.com/scientific-paper-translation/
+  Journal manuscripts, abstracts, reviewer responses, supplementary files and theses, translated in full and independently reviewed. No promise of journal acceptance.
+- Medical Latin translator: https://latinlinkmedical.com/insights/medical-latin-terminology-translation/
+  How Latin anatomical terms (Terminologia Anatomica), Latin INNs, error-prone prescription abbreviations and species names are handled in medical translation.
