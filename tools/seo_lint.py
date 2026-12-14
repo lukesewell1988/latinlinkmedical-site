@@ -62,6 +62,8 @@ def main():
     locs = set()
     for p in pages:
         raw = p.read_text()
+        if 'http-equiv="refresh"' in raw:
+            continue  # redirect stub (GitHub Pages ignores _redirects)
         parser = P()
         parser.feed(raw)
         rel = p.relative_to(ROOT).as_posix()
