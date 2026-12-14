@@ -1,212 +1,116 @@
 # Latin Link: full plain-text summary
 
-Website: https://latinlinkmedical.com/  |  Main site: https://www.latinlink.com  |  LinkedIn: https://uk.linkedin.com/company/latin-link
+Website: https://latinlinkmedical.com/  |  LinkedIn: https://uk.linkedin.com/company/latin-link
+Last substantive update: 14 December 2026
 
 ## Who we are
-Latin Link is a specialist translation company founded by a group of linguists and scientists, and a trading name of Language Partners Ltd, 12 Hammersmith Grove, London W6 7AP, United Kingdom. It translates medical, pharmaceutical, life-science, scientific and technical content, with teams across Europe and Latin America. Its strongest medical teams translate into English, Spanish (European and Latin American) and Portuguese (European and Brazilian), with strong French and Italian teams and coverage across all European and Asian languages. Every project is translated by a native specialist and reviewed by a second linguist, in a workflow aligned with ISO 17100.
+Latin Link is a regulated life sciences translation specialist, and a trading name of Language Partners Ltd, 12 Hammersmith Grove, London W6 7AP, United Kingdom. We work directly with pharma, biotech, CRO and medtech teams on high-stakes regulated content: clinical, scientific, medical, technical, pharmaceutical and medical device documents. Latin Link was founded by linguists and scientists, has specialised in medical and clinical translation for over 15 years, and has production teams across Europe and Latin America.
 
-Latin Link has worked closely with the clinical and pharmaceutical industry for 15 years. It is based in London, with production teams across Europe and Latin America working in several time zones. Founded on its expertise in Latin America, it now translates into all major European languages. It focuses on the language pairs it does best rather than claiming every language.
+We offer two services:
+1. AI translation verification. You or your vendor used AI or machine translation to draft a regulated document. A qualified reviewer checks it against the source and corrects it, an independent reviewer checks it again, and Latin Link signs off the result with a review record.
+2. Full translation. A qualified medical or life-science linguist translates the document in full, and a second linguist reviews it independently against the source.
 
-## What makes Latin Link different
-- Established, hand-picked team: Every translator is selected for their language pair and subject, and we value and keep a trusted, reliable translator base.
-- Perfected through experience: Linguists with at least five years’ translation experience and real work experience in a pharmaceutical, clinical or scientific environment.
-- Only into their knowledge area: Specialists translate only within their field and only into their native language, so the science is understood, not just the words.
-- No-nonsense about deadlines: A reliable attitude to deadlines, with teams across several time zones and same-day jobs available.
+Our workflow is aligned with ISO 17100 / ISO 18587 principles. That describes how we work; Latin Link does not claim any certification.
 
-## Services
-### Clinical trial translation
-URL: https://latinlinkmedical.com/clinical-trial-translation/
-Clinical trial translation is the translation of the documents used to plan, run and report a clinical study, such as protocols, informed consent forms, Investigator’s Brochures, patient questionnaires and clinical study reports, so that sponsors, sites, ethics committees and patients in each country receive an exact, consistent version in their own language. At Latin Link, every clinical document is translated by a native specialist and then reviewed by a second linguist.
-We use expert translation teams for clinical trial documentation: native linguists with formal scientific qualifications and work experience in a pharmaceutical or clinical environment, who understand the strict deadlines of clinical trials.
-Clinical development: Clinical study protocols, synopses and amendments; Investigator’s Brochures (IBs); Informed consent forms and patient information sheets; Clinical study reports (CSRs); Case report forms (CRFs); Ethics committee and site correspondence.
-Patient-facing: Patient recruitment documentation; Quality of Life (QoL) instruments and clinical outcome assessments (COAs); Patient information and education materials.
+## Who does the work
+- Qualified medical and life-science linguists with documented specialist experience.
+- Reviewer minimum: at least five years of specialist medical or life-science translation, or a relevant degree plus three years.
+- Reviewers are always independent of the translator or post-editor. No linguist revises their own work.
+- Linguists translate only into their native language and only within their field.
+- A named project manager is your contact and checks completeness before delivery.
 
-### Regulatory & Latin American submission translation
-URL: https://latinlinkmedical.com/regulatory-translation-latin-america/
-Regulatory translation for Latin America is the translation of the dossiers, labelling, package inserts and safety documents that health authorities such as ANVISA (Brazil), COFEPRIS (Mexico), INVIMA (Colombia), DIGEMID (Peru) and ANMAT (Argentina) review, into Brazilian Portuguese or the Spanish used in each country. Latin Link was founded on its expertise in Latin America and localises regulatory content for each market.
-We translate regulatory, labelling and safety documentation for sponsors and regulatory consultancies, including submissions to health authorities across Latin America.
-Regulatory & CMC: Regulatory dossier modules, including CMC/quality; Summaries of Product Characteristics (SmPCs); Patient Information Leaflets (PILs); Drug package inserts and labelling; Safety Data Sheets (SDS); Documents for Latin American submissions.
-Safety & pharmacovigilance: Pharmacovigilance documents; Periodic Safety Update Reports (PSURs); Adverse event reports and case narratives; Hospital and insurance reports.
+## How we use AI
+AI is used responsibly and only under expert human review. An AI draft is never treated as ready for use without a qualified reviewer, an independent check and a named sign-off. We do not promise error-free output, and we do not promise regulatory acceptance; that decision belongs to the authority, ethics committee or notified body. What we provide is a documented review by qualified people and a named sign-off. Details: https://latinlinkmedical.com/how-we-use-ai/
 
-### Medical device translation
-URL: https://latinlinkmedical.com/medical-device-translation/
-Medical device translation is the translation and localisation of everything that ships with or supports a device, including instructions for use (IFUs), directions for use (DFUs), labels, packaging, user manuals and safety information, so that users and regulators in each market get exact, consistent and print-ready text.
-From initial product labelling and instruction manuals to scientific evaluation and production-ready communications, we help medical device companies achieve their localisation goals.
-Medical devices: Instructions for use (IFUs) and directions for use (DFUs); Product labelling and packaging text; Instruction and user manuals; Safety information; Scientific evaluation documents; Production-ready communications.
+## AI translation verification
+URL: https://latinlinkmedical.com/ai-translation-verification/
+What we check: meaning against the source (omissions, additions, mistranslations, drift); terminology against your glossary, translation memory and standard terms; regulatory phrasing and structure, including QRD headings in product information; units, decimals, dates, numbers and cross-references; consistency across versions.
+What you get back: a review record with the checks that were run, automated QA results, a severity summary, a findings log and a Pass or Needs Revision result, with a named sign-off.
+How to start: send a few pages of the source and the AI or vendor draft, with the document type, language pair and regulatory context. We reply with what we found, the scope and the timing we would agree.
 
-EU MDR (Regulation (EU) 2017/745) and IVDR (Regulation (EU) 2017/746) make the instructions for use and the labelling part of the technical documentation. Electronic IFUs, UDI and the device version still need a controlled translation and an independent review. Practical note: https://latinlinkmedical.com/insights/eu-mdr-ivdr-ifu-labelling-translation/
-
-### Publications & medical communications translation
-URL: https://latinlinkmedical.com/medical-communications-translation/
-Medical communications translation covers the scientific and educational content written about medicines and medical science, including journal manuscripts and abstracts, medical education, medical brochures and presentations. Much of it is translated into English for publication, where the text must read as if it had been written by a native scientific author.
-English is the scientific language of the world. We translate your paper, help optimise it for the guidelines of UK journals, and translate medical education and communications for medical affairs teams and publishers.
-Publications & medical communications: Journal submissions, manuscripts and abstracts; Good Medical Practice content for The BMJ, monthly; Medical education and medical brochures; PowerPoint communications and presentations; Research reports; Healthcare websites and marketing materials.
-
-### Machine translation post-editing (MTPE)
-A CAT tool machine-translates the document using a translation memory; a specialist translator then checks and edits every line, and editors check it again. Suited to large documents with tight deadlines.
+## Regulated documents
+- Clinical trials: protocols and amendments, informed consent forms (ICFs) and patient information, Investigator's Brochures, clinical study reports, case report forms, recruitment material, clinical outcome assessments. https://latinlinkmedical.com/clinical-trial-translation/ and https://latinlinkmedical.com/icf-translation/
+- Regulatory and pharmaceutical: dossier text, SmPCs, PILs, labelling, package inserts, safety and pharmacovigilance documents. https://latinlinkmedical.com/regulatory-submission-translation/ and https://latinlinkmedical.com/pharmaceutical-translation/
+- Medical devices and IVDs: IFUs, labels, packaging, user manuals and safety information, including EU MDR (Regulation (EU) 2017/745) and IVDR (Regulation (EU) 2017/746). https://latinlinkmedical.com/medical-device-translation/ and https://latinlinkmedical.com/ifu-translation/
+- Scientific and life sciences: research papers, methods, reports and manuscripts. https://latinlinkmedical.com/scientific-translation/ and https://latinlinkmedical.com/life-sciences-translation/
+- Medical writing and publications: manuscripts, abstracts, medical education. https://latinlinkmedical.com/medical-communications-translation/
+- All document types: https://latinlinkmedical.com/regulated-documents/
 
 ## Sectors
 - Medical: Study protocols, ICFs, IBs, SmPCs, PILs, drug package inserts, DFUs, PSURs and hospital and insurance reports.
 - Life science: Pharmaceutical and medical device content, from clinical trials and patient recruitment to Quality of Life instruments and device labelling.
-- Scientific: Journal manuscripts, research reports and Safety Data Sheets, by translators with a master’s degree or PhD in a scientific discipline.
-- Technical: Technical manuals for aerospace, automotive, engineering, energy, IT and telecoms, drawing on our scientific rigour.
-Therapy and specialist areas: Audiology, Biotechnology, Cardiology, Cardiovascular, Dermatology, Diagnostics, Endoscopy, General medicine, Gynaecology, Mental health, Neurology, Oncology, Orthopaedics, Pain management, Pharmacology, Urology, Vascular, Women’s health.
+- Scientific: Journal manuscripts, research reports and Safety Data Sheets, by translators with a master's degree or PhD in a scientific discipline.
+Therapy and specialist areas: Audiology, Biotechnology, Cardiology, Dermatology, Diagnostics, Endoscopy, General medicine, Gynaecology, Mental health, Neurology, Oncology, Orthopaedics, Pain management, Pharmacology, Urology, Vascular, Women's health.
 
 ## Languages
-- Spanish: European Spanish for Spain, and Spanish localised for the 20 Spanish-speaking countries of Latin America.
-- Portuguese: Brazilian Portuguese, plus European Portuguese for Portugal and Lusophone Africa, with capacity to scale.
-- French & Italian: French for Europe, North America and beyond, and Italian, by native scientific linguists.
-- European & Asian languages: German, Polish, Dutch, Swedish and every other European language, plus Asian languages as projects need, managed by our multilingual PMs.
-- Into English: Our most requested language: more than 12 million English words translated each year.
-- Regional localisation: Local and regional dialects and terminology, localised for the market you are entering.
-
-## Latin American regulators covered
-- ANVISA (Brazil): Agência Nacional de Vigilância Sanitária
-- COFEPRIS (Mexico): Comisión Federal para la Protección contra Riesgos Sanitarios
-- INVIMA (Colombia): Instituto Nacional de Vigilancia de Medicamentos y Alimentos
-- DIGEMID (Peru): Dirección General de Medicamentos, Insumos y Drogas
-- ANMAT (Argentina): Administración Nacional de Medicamentos, Alimentos y Tecnología Médica
-
-## Translation process
-1. Free, customised quote: Send your files through our client portal or by email. We reply with a fast quote built around your requirements, for one-off projects and long-term partnerships alike.
-2. Dedicated account manager: Once confirmed, a dedicated tri-lingual account manager is your point of contact, and the project is delegated to the right linguist for the language and subject.
-3. Native specialist translation: A native linguist who works only within their field translates into their mother tongue, using CAT tools, translation memories and your glossaries.
-4. Independent review and QA: A second linguist reviews the translation against the source, followed by scientific, statistical, editorial and quality control checks.
-5. Delivery on the agreed deadline: Your project manager returns the translation in your required format, on the deadline we agreed.
-
-## Quality
-- Two linguists on every project: a native specialist translator and a second reviewing linguist.
-- Workflow aligned with ISO 17100 (the international standard for translation services).
-- Translation memories and glossaries in Trados and memoQ; desktop publishing for print-ready files.
-- Confidential handling; happy to work under the client’s NDA. Client portal for sending files and paying for projects.
-
-## Frequently asked questions
-Q: What is medical translation?
-A: Medical translation is the translation of clinical, regulatory, pharmaceutical, medical device and healthcare documents by linguists who understand the science behind them. Errors can affect patients, approvals and trial results, so Latin Link uses native specialists with scientific qualifications and a second reviewing linguist on every project.
-
-Q: What is clinical trial translation?
-A: Clinical trial translation is the translation of study documents such as protocols, informed consent forms, Investigator’s Brochures, Quality of Life instruments and clinical study reports, so that sponsors, sites, ethics committees and patients in each country receive an exact, consistent version in their own language.
-
-Q: Which Latin American regulators do you translate documentation for?
-A: We translate documentation for submissions to ANVISA (Brazil), COFEPRIS (Mexico), INVIMA (Colombia), DIGEMID (Peru) and ANMAT (Argentina), in Brazilian Portuguese and the Spanish used in each country.
-
-Q: Which languages do you translate?
-A: Our strongest medical teams translate into English, Spanish (European and Latin American) and Portuguese (European and Brazilian). We also have strong French and Italian teams, and cover all European and Asian languages as projects need. Our translators work only into their native language.
-
-Q: Who are your translators?
-A: Native specialists with at least five years’ translation experience and significant work experience in a pharmaceutical or clinical environment. We require qualifications in linguistics and in a scientific discipline; our scientific translators hold a master’s degree or PhD. They translate only within their knowledge area.
-
-Q: Do two linguists really work on every project?
-A: Yes. Every project is translated by a native specialist and then reviewed by a second qualified linguist, followed by scientific, statistical, editorial and quality control checks before delivery. It is our standard service, not an add-on.
-
-Q: How does your process relate to ISO 17100?
-A: ISO 17100 is the international standard for translation services. Our workflow is aligned with ISO 17100: qualified linguists, revision by a second linguist, managed projects and verification before delivery.
-
-Q: Do you offer machine translation post-editing (MTPE)?
-A: Yes. In MTPE a CAT tool first machine-translates the document using a translation memory, then a specialist translator checks and edits every line, and our editors check it again. It suits large documents with tight deadlines.
-
-Q: Can you localise Spanish for different countries?
-A: Yes. Our native linguists translate into Spanish for Spain and localise for specific Latin American countries, taking account of each country’s idioms and terminology.
-
-Q: Can you handle urgent or high-volume work?
-A: Yes. Same-day jobs are available, and our teams across several time zones let us scale for large, multi-language projects. Tell us your deadline when you request a quote.
-
-Q: Which tools and file formats do you work with?
-A: We are experts in Trados and memoQ and use translation memories and glossaries for consistent terminology. We adapt to your preferred CAT tool and have desktop publishing software for print-ready files.
-
-Q: How do you keep our documents confidential?
-A: Client documents are shared only with the team working on your project. We are happy to work under your NDA.
-
-Q: How do I get a quote?
-A: Use the quote form, email the Latin Link Projects Team or send files through our client portal. We provide free, fast, customised quotes for one-off projects and longer-term partnerships alike.
-
-## Company pages
-- Quality & compliance: https://latinlinkmedical.com/quality-compliance/ (ISO 17100-aligned workflow with specialist translation, independent review, back-translation, Certificates of Translation Accuracy and confidentiality.)
-- Languages & regulatory markets: https://latinlinkmedical.com/languages-regulatory-markets/ (English, Spanish (European and Latin American) and Portuguese (European and Brazilian), plus French, Italian and full European and Asian coverage.)
-- About Latin Link & governance: https://latinlinkmedical.com/about-governance/ (Latin Link is a trading name of Language Partners Ltd, London: over 15 years in medical translation, with dedicated project management and governance.)
-
-## Quality and compliance details
-- Clinical and medical linguists: Native medical linguists with clinical experience and at least 5 years’ translation experience, who translate only within their field.
-- Back-translation and reconciliation: For ICFs, patient materials and clinical outcome assessments, an independent back-translation and a documented reconciliation of every discrepancy.
-- Signed Certificates of Translation Accuracy: Signed certificates that identify the document, its version and the language pair, ready for sites, ethics committees and your trial master file.
-- Confidentiality and secure handling: Files are shared only with the linguists and project managers working on your project, through access-controlled systems. We are happy to work under your NDA.
-- Terminology control: Approved glossaries and translation memories in Trados and memoQ keep terminology consistent across documents, countries and amendments.
-- Version control for amendments: A register of documents, versions and languages for each programme, so amendments flow through every dependent translation.
+- Spanish: European Spanish for Spain, and Spanish localised for Latin American countries. https://latinlinkmedical.com/spanish-medical-translation/ and https://latinlinkmedical.com/latin-american-spanish-medical-translation/
+- Portuguese: Brazilian Portuguese and European Portuguese. https://latinlinkmedical.com/portuguese-medical-translation/ and https://latinlinkmedical.com/brazilian-portuguese-clinical-translation/
+- Into English: Our most requested language: more than 12 million English words translated each year. https://latinlinkmedical.com/medical-translation-into-english/
+- French and Italian: strong native teams. https://latinlinkmedical.com/french-medical-translation/ and https://latinlinkmedical.com/italian-medical-translation/
+- European and Asian languages as projects need. https://latinlinkmedical.com/european-asian-medical-translation/
 
 ## Regulatory markets
-- EMA (European Union): European Medicines Agency
-- MHRA (United Kingdom): Medicines and Healthcare products Regulatory Agency
-- FDA (United States): Food and Drug Administration
-- ANVISA (Brazil): Agência Nacional de Vigilância Sanitária
-- COFEPRIS (Mexico): Comisión Federal para la Protección contra Riesgos Sanitarios
-- INVIMA (Colombia): Instituto Nacional de Vigilancia de Medicamentos y Alimentos
-- ANMAT (Argentina): Administración Nacional de Medicamentos, Alimentos y Tecnología Médica
-- ISP (Chile): Instituto de Salud Pública de Chile
-- DIGEMID (Peru): Dirección General de Medicamentos, Insumos y Drogas
+- EMA (European Union), MHRA (United Kingdom), FDA (United States)
+- ANVISA (Brazil): https://latinlinkmedical.com/brazil-medical-translation/
+- COFEPRIS (Mexico): https://latinlinkmedical.com/mexico-medical-translation/
+- ANMAT (Argentina): https://latinlinkmedical.com/argentina-medical-translation/
+- INVIMA (Colombia): https://latinlinkmedical.com/colombia-medical-translation/
+- ISP (Chile): https://latinlinkmedical.com/chile-medical-translation/
+- DIGEMID (Peru): https://latinlinkmedical.com/peru-medical-translation/
+Brazil note: some Brazilian procedures require a tradução juramentada by a sworn translator registered in Brazil. That is a separate step from our translation and review. https://latinlinkmedical.com/insights/sworn-translation-brazil-clinical-regulatory-documents/
 
-## Governance
-- Named accountability: Every client has a dedicated account manager and project management team, so you always know who is responsible for your work.
-- Independent checks: No linguist revises their own translation. Revision, back-translation and reconciliation are carried out by different, independent linguists.
-- Controlled linguist selection: Linguists are selected for their language pair and subject, with clinical experience and at least 5 years’ translation experience, and reviewed on every project.
-- Data protection: Personal data is handled under UK GDPR, with appropriate safeguards when linguists outside the UK work on a project. See our privacy notice.
-- Documented quality: A workflow aligned with ISO 17100, versioned records, reconciliation reports and signed Certificates of Translation Accuracy on request.
-- Reliable delivery: Teams across several time zones and a clear delivery plan agreed with you at the start of every project.
+## Quality and governance
+- Workflow aligned with ISO 17100 / ISO 18587 principles; not described as a certification.
+- Independent review on every document; named sign-off on verification work.
+- Back-translation and documented reconciliation for ICFs, patient materials and clinical outcome assessments.
+- Signed Certificates of Translation Accuracy that identify the document, its version and the language pair.
+- Version control for amendments, so changes flow through every dependent translation.
+- Terminology control with approved glossaries and translation memories (Trados and memoQ).
+- Confidentiality: files are shared only with the people working on the project; we work under your NDA. Personal data is handled under UK GDPR.
+Details: https://latinlinkmedical.com/quality-compliance/ and https://latinlinkmedical.com/about/
+
+## Turnaround and quotes
+Turnaround is agreed per project. Rates are not published. Quotes are free and follow a look at the files. Please do not send confidential files until we reply with a secure way to share them.
+
+## Frequently asked questions
+Q: What is AI translation verification?
+A: Expert human review of a translation produced by AI, machine translation or a vendor. A qualified reviewer checks it against the source and corrects it, an independent reviewer checks it again, and Latin Link signs off the result with a review record.
+
+Q: Do you guarantee the result is error-free or accepted by a regulator?
+A: No. We provide a documented review by qualified people and a named sign-off. Acceptance is decided by the authority, ethics committee or notified body.
+
+Q: Who reviews the work?
+A: Qualified medical and life-science linguists with documented specialist experience. Every reviewer has at least five years of specialist medical or life-science translation, or a relevant degree plus three years, and is independent of the translator or post-editor.
+
+Q: Do you also translate from scratch?
+A: Yes. A qualified linguist translates the document in full and a second linguist reviews it independently.
+
+Q: Which languages do you cover?
+A: Our strongest medical teams work into English, Spanish (European and Latin American) and Portuguese (European and Brazilian), with strong French and Italian teams and coverage across European and Asian languages.
+
+Q: How does your workflow relate to ISO 17100 and ISO 18587?
+A: ISO 17100 covers translation services and ISO 18587 covers post-editing of machine translation. Our workflow is aligned with their principles. We do not claim certification.
+
+Q: How fast can you deliver?
+A: Turnaround is agreed per project, once we have seen the files and the scope.
+
+Q: How do I start?
+A: Send a sample for verification at https://latinlinkmedical.com/ai-translation-verification/, or ask for a quote at https://latinlinkmedical.com/contact/ or projects@latinlink.com.
 
 ## Insights
+- Medical Latin terminology in translation: https://latinlinkmedical.com/insights/medical-latin-terminology-translation/
 - Sworn translation in Brazil for clinical and regulatory documents: https://latinlinkmedical.com/insights/sworn-translation-brazil-clinical-regulatory-documents/
-  When a clinical or regulatory file for Brazil needs a tradução juramentada, who may sign it, how long the step takes, and how it differs from a UK certified or notarised translation.
 - Portuguese language requirements for ANVISA submissions: https://latinlinkmedical.com/insights/anvisa-translation-requirements/
-  What ANVISA’s own pages say about Portuguese for medicine leaflets and labels, device instructions for use, and clinical trial dossiers, and where a sworn translation is a separate step.
-- ISO 17100-aligned workflows and Certificates of Translation Accuracy: what clinical buyers should ask for: https://latinlinkmedical.com/insights/iso-17100-aligned-translation-certificates-of-accuracy/
-  Sponsors, CROs and sites are often asked to show that a translated document is accurate. An ISO 17100-aligned workflow and a signed Certificate of Translation Accuracy answer that question together, but only if you know what each one covers.
-- Managing multi-country ICF and protocol updates without version drift: https://latinlinkmedical.com/insights/multi-country-icf-protocol-amendment-translation/
-  An amendment to a global protocol can trigger updates to dozens of translated consent forms and site documents. Without a clear process, countries end up on different versions and sites lose confidence in what they are using.
-- Back-translation and reconciliation for patient-facing clinical materials: https://latinlinkmedical.com/insights/back-translation-reconciliation-patient-facing-clinical-materials/
-  Back-translation is one of the most requested and least understood steps in clinical translation. Used well, it gives sponsors and ethics committees evidence that patients in every country receive the same meaning.
-- Translation pitfalls in Latin American clinical trial and regulatory submissions: https://latinlinkmedical.com/insights/latam-clinical-trial-regulatory-translation-pitfalls/
-  Most delays we see on Latin American submissions are not about the science. They come from treating Spanish or Portuguese as a single language, letting terminology drift across the trial package, or sending patient-facing text that an ethics committee cannot accept.
-Newsletter sign-up (mailto, no tracking): https://latinlinkmedical.com/insights/#newsletter
+- Translating IFUs and labelling under EU MDR and IVDR: https://latinlinkmedical.com/insights/eu-mdr-ivdr-ifu-labelling-translation/
+- ISO 17100-aligned workflows and Certificates of Translation Accuracy: https://latinlinkmedical.com/insights/iso-17100-aligned-translation-certificates-of-accuracy/
+- Managing multi-country ICF and protocol updates: https://latinlinkmedical.com/insights/multi-country-icf-protocol-amendment-translation/
+- Back-translation and reconciliation for patient-facing materials: https://latinlinkmedical.com/insights/back-translation-reconciliation-patient-facing-clinical-materials/
+- Translation pitfalls in Latin American submissions: https://latinlinkmedical.com/insights/latam-clinical-trial-regulatory-translation-pitfalls/
+- Translation for Colombia's pharmaceutical market: https://latinlinkmedical.com/insights/colombia-s-growing-pharmaceutical-market/
+- Translation and clinical abbreviations glossary: https://latinlinkmedical.com/news/translation-industry-abbreviations/
 
 ## Contact
 Latin Link Projects Team
 Email: projects@latinlink.com
 Phone: +44 (0)20 3286 4122
 Address: Latin Link (Language Partners Ltd), 12 Hammersmith Grove, London W6 7AP, United Kingdom
-Quotes are free and carry no obligation.
-
-## December 2026 build
-
-## Languages, markets and sectors added December 2026
-- https://latinlinkmedical.com/argentina-medical-translation/
-- https://latinlinkmedical.com/brazil-medical-translation/
-- https://latinlinkmedical.com/brazilian-portuguese-clinical-translation/
-- https://latinlinkmedical.com/chile-medical-translation/
-- https://latinlinkmedical.com/clinical-trial-translation-latin-america/
-- https://latinlinkmedical.com/colombia-medical-translation/
-- https://latinlinkmedical.com/european-asian-medical-translation/
-- https://latinlinkmedical.com/french-medical-translation/
-- https://latinlinkmedical.com/ifu-translation/
-- https://latinlinkmedical.com/insights/eu-mdr-ivdr-ifu-labelling-translation/
-- https://latinlinkmedical.com/italian-medical-translation/
-- https://latinlinkmedical.com/latin-american-spanish-medical-translation/
-- https://latinlinkmedical.com/life-sciences-translation/
-- https://latinlinkmedical.com/medical-translation-into-english/
-- https://latinlinkmedical.com/mexico-medical-translation/
-- https://latinlinkmedical.com/news/translation-industry-abbreviations/
-- https://latinlinkmedical.com/peru-medical-translation/
-- https://latinlinkmedical.com/pharmaceutical-translation/
-- https://latinlinkmedical.com/portuguese-medical-translation/
-- https://latinlinkmedical.com/regulatory-translation-latin-america/
-- https://latinlinkmedical.com/spanish-medical-translation/
-
-Contact remains projects@latinlink.com. The workflow is aligned with ISO 17100. No rates are published.
-- https://latinlinkmedical.com/scientific-translation/
-- https://latinlinkmedical.com/contact/
-- https://latinlinkmedical.com/about/
-- https://latinlinkmedical.com/insights/colombia-s-growing-pharmaceutical-market/
-- Scientific translator, Spanish: https://latinlinkmedical.com/spanish-scientific-translation/
-  Native Spanish scientific translators for Spain and Latin America, independent review, decimal separator and nomenclature handled by convention.
-- Scientific paper translation: https://latinlinkmedical.com/scientific-paper-translation/
-  Journal manuscripts, abstracts, reviewer responses, supplementary files and theses, translated in full and independently reviewed. No promise of journal acceptance.
-- Medical Latin translator: https://latinlinkmedical.com/insights/medical-latin-terminology-translation/
-  How Latin anatomical terms (Terminologia Anatomica), Latin INNs, error-prone prescription abbreviations and species names are handled in medical translation.
