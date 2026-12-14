@@ -12,7 +12,7 @@ if grep -q "Disallow: /" "$ROOT/robots.txt"; then
   echo "IndexNow not run: robots.txt disallows crawling (preview)."
   exit 0
 fi
-if grep -R -l 'noindex' "$ROOT" --include='*.html' | grep -v '/404.html$' | grep -q .; then
+if grep -R -l 'noindex' "$ROOT" --include='*.html' | grep -v '/404.html$' | xargs -r grep -L 'http-equiv="refresh"' | grep -q .; then
   echo "IndexNow not run: a content page is marked noindex."
   exit 0
 fi
