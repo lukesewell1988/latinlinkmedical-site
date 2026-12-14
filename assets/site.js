@@ -184,6 +184,22 @@
     });
   }
 
+
+  /* Submit state and field error marking (14 Dec 2026). Tracking unchanged. */
+  d.querySelectorAll('form#quick-quote-form, form#quote-form').forEach(function (f) {
+    f.addEventListener('invalid', function (e) { if (e.target && e.target.setAttribute) e.target.setAttribute('aria-invalid', 'true'); }, true);
+    f.addEventListener('input', function (e) { var t = e.target; if (t && t.getAttribute && t.getAttribute('aria-invalid') === 'true' && t.checkValidity()) t.removeAttribute('aria-invalid'); }, true);
+    f.addEventListener('change', function (e) { var t = e.target; if (t && t.getAttribute && t.getAttribute('aria-invalid') === 'true' && t.checkValidity()) t.removeAttribute('aria-invalid'); }, true);
+    var st = f.querySelector('.status, #form-status');
+    var btn = f.querySelector('button[type="submit"]');
+    if (!st || !btn || !window.MutationObserver) return;
+    new MutationObserver(function () {
+      var busy = st.textContent.indexOf('Sending') === 0;
+      btn.disabled = busy;
+      if (busy) btn.setAttribute('aria-busy', 'true'); else btn.removeAttribute('aria-busy');
+    }).observe(st, { childList: true, characterData: true, subtree: true });
+  });
+
   /* Newsletter form: same mailto pattern as the quote form, no storage on this site. */
   var news = d.getElementById('news-form');
   if (news) {

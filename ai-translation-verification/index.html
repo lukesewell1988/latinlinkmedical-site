@@ -32,10 +32,10 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you guarantee the result is error-free?", "acceptedAnswer": {"@type": "Answer", "text": "No. We guarantee a documented review by qualified people and a named sign-off, not zero errors."}}, {"@type": "Question", "name": "Will the regulator accept it?", "acceptedAnswer": {"@type": "Answer", "text": "We cannot promise that. We verify the language; you remain responsible for the submission."}}, {"@type": "Question", "name": "Which AI or machine translation tools can you review?", "acceptedAnswer": {"@type": "Answer", "text": "Output from any tool or vendor. Knowing which tool was used helps us look in the right places."}}, {"@type": "Question", "name": "What is in the review record?", "acceptedAnswer": {"@type": "Answer", "text": "The checks run, automated QA results from Verifika and Trados Verify, a severity summary, a findings log, and a Pass or Needs Revision result. Tracked changes are available on request."}}, {"@type": "Question", "name": "What does a Pass mean?", "acceptedAnswer": {"@type": "Answer", "text": "No Critical findings, no unresolved Major findings, and no more than three Minor findings per 1,000 words."}}, {"@type": "Question", "name": "How long does it take and what does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Both are agreed per project and quoted with the sample. We do not publish rates."}}, {"@type": "Question", "name": "Can you review a draft from our current vendor?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We review the text, not the vendor."}}, {"@type": "Question", "name": "Do you also translate from scratch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Full translation by document type is on the regulated documents page, with AI used only where it suits the document and always under expert review."}}]}</script>
 <script src="../assets/theme-init.js"></script>
 <link rel="stylesheet" href="../assets/site.css?v=20261211g">
-<link rel="stylesheet" href="../assets/teal.css?v=20261211h">
+<link rel="stylesheet" href="../assets/teal.css?v=20261214a">
 
 <script src="../assets/analytics.js?v=20261211c" defer></script>
-<script src="../assets/site.js?v=20261211h" defer></script>
+<script src="../assets/site.js?v=20261214a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -72,6 +72,7 @@
   <h2 id="qq-h">Send a sample for verification</h2>
   <p class="qq-sub">Tell us what you have. We reply with what we found, the scope and the timing we would agree, quoted with the sample.</p>
   <form id="quick-quote-form" action="https://formspree.io/f/xzegeggd" method="post" data-endpoint="https://formspree.io/f/xzegeggd" data-mailto="projects@latinlink.com">
+    <p class="req-note">All fields are required unless marked optional.</p>
     <input type="hidden" name="form-name" value="sample-verification">
     <input type="hidden" name="form_variant" value="verification">
     <input type="hidden" name="_subject" value="Sample verification request — latinlinkmedical.com">
@@ -79,13 +80,13 @@
     <p aria-hidden="true" class="hp"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
     <div class="fgrid">
       <div class="field"><label for="qq-name">Name</label><input id="qq-name" name="name" type="text" autocomplete="name" required></div>
-      <div class="field"><label for="qq-email">Work email</label><input id="qq-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="qq-email">Work email</label><input id="qq-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
       <div class="field"><label for="qq-company">Company</label><input id="qq-company" name="company" type="text" autocomplete="organization" required></div>
-      <div class="field"><label for="qq-role">Your role</label>
-        <select id="qq-role" name="role" required><option value="">Select…</option><option>Regulatory affairs</option><option>Clinical operations</option><option>Medical writing or medical affairs</option><option>Quality or RA (medtech, IVD)</option><option>Other</option></select></div>
+      <div class="field"><label for="qq-role">Your role <span class="opt">(optional)</span></label>
+        <select id="qq-role" name="role"><option value="">Select…</option><option>Regulatory affairs</option><option>Clinical operations</option><option>Medical writing or medical affairs</option><option>Quality or RA (medtech, IVD)</option><option>Other</option></select></div>
       <div class="field"><label for="qq-doc">Document type</label>
         <select id="qq-doc" name="doctype" required><option value="">Select…</option><option>ICF or patient-facing clinical</option><option>Protocol, IB, CSR or COA</option><option>SmPC, PIL or labelling</option><option>Regulatory submission text</option><option>IFU or device labelling (MDR, IVDR)</option><option>Scientific or technical</option><option>Other / not sure</option></select></div>
-      <div class="field"><label for="qq-ctx">Regulatory context</label>
+      <div class="field"><label for="qq-ctx">Regulatory context <span class="opt">(optional)</span></label>
         <select id="qq-ctx" name="regulatory_context"><option value="">Select…</option><option>EU (EMA, MDR, IVDR)</option><option>UK (MHRA)</option><option>US (FDA)</option><option>Brazil (ANVISA)</option><option>Mexico (COFEPRIS)</option><option>Other Latin America</option><option>Not sure</option></select></div>
       <div class="field"><label for="qq-from">Source language</label><input id="qq-from" name="source_language" type="text" placeholder="For example English" required></div>
       <div class="field"><label for="qq-to">Target language and variant</label><input id="qq-to" name="target_language" type="text" placeholder="For example Spanish (Mexico)" required></div>

@@ -79,3 +79,16 @@ html body .who-i,html body .pil,html body .svc,html body .card{border-radius:14p
 html body .hd .logo svg,html body .ft .logo svg{color:#B7DCE6!important}
 .t2-hero .sub{max-width:40em}
 @media (max-width:979px){html body .phero{padding-top:0!important}}
+
+/* Polish pass 14 Dec 2026 (impeccable-design-polish + conversion): typography, alignment, states. Brand unchanged. */
+.t2-hero h1{letter-spacing:-.035em!important}
+h1,h2,h3{text-wrap:balance}
+.prose p,.lead,.sub,.fdesc{text-wrap:pretty}
+@media (min-width:900px){.intro-g{align-items:start}}
+.consent a,.fnote a,.form-sub a,.prose p a,.prose li a,.fdesc a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.req-note{font-size:var(--fs-ui,.875rem);color:var(--mute);margin:0 0 var(--s2,12px)}
+.field input:user-invalid,.field select:user-invalid,.field textarea:user-invalid,.field [aria-invalid="true"]{border-color:#B3261E!important}
+.field input:user-invalid:focus,.field select:user-invalid:focus,.field textarea:user-invalid:focus{box-shadow:0 0 0 3px rgba(179,38,30,.22)!important}
+button[type="submit"][aria-busy="true"]{opacity:.7;cursor:progress}
+.status:not(:empty){margin-top:var(--s2,12px);font-weight:500}
+@media (max-width:760px){.ft ul a{display:inline-flex;align-items:center;min-height:40px}.f-contact li{min-height:24px}}
