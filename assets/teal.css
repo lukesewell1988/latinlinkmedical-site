@@ -92,3 +92,14 @@ h1,h2,h3{text-wrap:balance}
 button[type="submit"][aria-busy="true"]{opacity:.7;cursor:progress}
 .status:not(:empty){margin-top:var(--s2,12px);font-weight:500}
 @media (max-width:760px){.ft ul a{display:inline-flex;align-items:center;min-height:40px}.f-contact li{min-height:24px}}
+
+/* Cookie consent banner (14 Dec 2026): equal-weight Accept / Reject, non-blocking. */
+.ll-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9000;max-width:560px;margin:0 auto;background:#0B5568;color:#FAF9F5;font:400 15px/1.5 Manrope,var(--fb,system-ui),sans-serif;padding:16px 18px;border:1px solid #B7DCE6;box-shadow:0 8px 24px rgba(20,20,19,.25)}
+.ll-consent[hidden]{display:none}
+.ll-consent p{margin:0 0 12px;color:#FAF9F5}
+.ll-consent a{color:#FAF9F5;text-decoration:underline;text-underline-offset:.18em}
+.ll-consent-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ll-consent button{min-height:44px;font:600 15px/1 Manrope,var(--fb,system-ui),sans-serif;background:#FAF9F5;color:#141413;border:1.5px solid #FAF9F5;border-radius:0;cursor:pointer}
+.ll-consent button:hover{background:#B7DCE6;border-color:#B7DCE6}
+.ll-consent button:focus-visible,.ll-consent a:focus-visible{outline:3px solid #B7DCE6;outline-offset:2px}
+.legal button.ck-link,.legal a[data-cookie-settings]{color:inherit}

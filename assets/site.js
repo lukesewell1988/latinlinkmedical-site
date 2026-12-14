@@ -375,7 +375,7 @@
   window.llEvent = function (name, params) {
     var id = window.LL_GA_ID || '';
     if (!/^G-[A-Z0-9]+$/.test(id) || typeof window.gtag !== 'function') return;
-    window.gtag('event', name, params || {});
+    try { window.gtag('event', name, params || {}); } catch (e) {}
   };
   d.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="mailto:projects@latinlink.com"]');

@@ -104,7 +104,7 @@ def footer(root):
    {col("Where we work", NAV_MARKETS)}
    <div><h2>Contact</h2><ul class="f-contact"><li>Latin Link Projects Team</li><li><a href="mailto:projects@latinlink.com">projects@latinlink.com</a></li><li><a href="tel:+442032864122">+44 (0)20 3286 4122</a></li><li>12 Hammersmith Grove<br>London W6 7AP, UK</li><li><a href="{root}privacy/">Privacy notice</a></li><li><a href="{root}about-governance/">About</a></li></ul></div>
   </div>
-  <div class="legal"><span>&copy; <span id="year">2026</span> Latin Link, a trading name of Language Partners Ltd, London.</span><span><a href="{root}privacy/">Privacy</a> · No cookies</span></div>
+  <div class="legal"><span>&copy; <span id="year">2026</span> Latin Link, a trading name of Language Partners Ltd, London.</span><span><a href="{root}privacy/">Privacy</a> · Analytics cookies only with your consent · <a href="{root}privacy/#cookies" data-cookie-settings>Cookie settings</a></span></div>
  </div>
 </footer>'''
 
@@ -191,7 +191,7 @@ def head(title, meta, path, schemas, depth):
 {blocks}
 <script src="{root}assets/theme-init.js"></script>
 <link rel="stylesheet" href="{root}assets/site.css?v=20261211g">
-<script src="{root}assets/analytics.js?v=20261211c" defer></script>
+<script src="{root}assets/analytics.js?v=20261214c" defer></script>
 <script src="{root}assets/site.js?v=20261211c" defer></script>
 </head>
 <body>
