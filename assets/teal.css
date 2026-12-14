@@ -103,3 +103,5 @@ button[type="submit"][aria-busy="true"]{opacity:.7;cursor:progress}
 .ll-consent button:hover{background:#B7DCE6;border-color:#B7DCE6}
 .ll-consent button:focus-visible,.ll-consent a:focus-visible{outline:3px solid #B7DCE6;outline-offset:2px}
 .legal button.ck-link,.legal a[data-cookie-settings]{color:inherit}
+
+.legal a[href]{text-decoration:underline;text-underline-offset:.18em}
