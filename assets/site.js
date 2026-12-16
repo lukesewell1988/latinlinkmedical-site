@@ -352,23 +352,66 @@
 
   /* Text reveal for headings and leads that start below the fold.
      The hero is left alone so the first paint is immediate. If JS or the
-     observer never runs, nothing is hidden. */
-  if (!reduce && 'IntersectionObserver' in window) {
-    var textIo = new IntersectionObserver(function (entries) {
+     observer never runs, nothing is hidden.
+     Note: h2.txt-wait is hidden with clip-path: inset(0 0 100% 0). Chromium
+     applies clip-path when it works out intersection, so a fully clipped
+     heading never reports isIntersecting and was never revealed. Headings are
+     therefore revealed from their layout box (getBoundingClientRect), which
+     clip-path does not change. Scroll/resize checks and a final timer back
+     this up, so no heading can stay hidden. */
+  if (!reduce) {
+    var pendingText = [];
+    function revealText(el) {
+      el.classList.add('txt-in');
+      pendingText = pendingText.filter(function (x) { return x !== el; });
+    }
+    function textInView(el) {
+      var r = el.getBoundingClientRect();
+      var vh = window.innerHeight || d.documentElement.clientHeight;
+      if (!r.height && !r.width) return false;
+      return r.bottom > 0 && r.top < vh * 0.92;
+    }
+    function checkText() {
+      pendingText.slice().forEach(function (el) { if (textInView(el)) revealText(el); });
+      if (!pendingText.length) {
+        window.removeEventListener('scroll', onTextScroll);
+        window.removeEventListener('resize', onTextScroll);
+      }
+    }
+    var textTick = false;
+    function onTextScroll() {
+      if (textTick) return;
+      textTick = true;
+      window.requestAnimationFrame(function () { textTick = false; checkText(); });
+    }
+    var textIo = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        en.target.classList.add('txt-in');
+        /* isIntersecting is unreliable for clipped headings, so confirm with the layout box. */
+        if (!en.isIntersecting && !textInView(en.target)) return;
+        revealText(en.target);
         textIo.unobserve(en.target);
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.2 });
+      if (!pendingText.length) {
+        window.removeEventListener('scroll', onTextScroll);
+        window.removeEventListener('resize', onTextScroll);
+      }
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0 }) : null;
     d.querySelectorAll('main h2, main .lead').forEach(function (el) {
       if (el.closest('.hero')) return;
       var r = el.getBoundingClientRect();
       if (r.top > window.innerHeight * 0.92) {
         el.classList.add('txt-wait');
-        textIo.observe(el);
+        pendingText.push(el);
+        if (textIo) textIo.observe(el);
       }
     });
+    if (pendingText.length) {
+      window.addEventListener('scroll', onTextScroll, { passive: true });
+      window.addEventListener('resize', onTextScroll);
+      /* Last resort: reveal anything still waiting once the page has loaded. */
+      window.setTimeout(function () { checkText(); }, 1500);
+      window.addEventListener('load', function () { window.setTimeout(checkText, 500); });
+    }
   }
 
   /* generate_lead and contact_email_click. No names, emails or message text. */
