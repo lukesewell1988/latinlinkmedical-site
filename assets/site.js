@@ -179,7 +179,7 @@
       if (!endpoint || endpoint.indexOf('FORMSPREE_ID_TODO') !== -1) { qqMail(); return; }
       if (qqStatus) qqStatus.textContent = 'Sending…';
       fetch(endpoint, { method: 'POST', body: new FormData(qq), headers: { 'Accept': 'application/json' } })
-        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; if (window.llEvent) window.llEvent('generate_lead', { form_id: (qq.querySelector('input[name="form_variant"]') ? 'sample_verification' : 'quick_quote'), form_variant: (qq.querySelector('input[name="form_variant"]') ? 'verification' : 'quote'), page_path: location.pathname }); })
+        .then(function (r) { if (!r.ok) throw new Error('send failed'); qq.reset(); if (qqStatus) qqStatus.textContent = 'Thank you. The Latin Link Projects Team will reply from projects@latinlink.com.'; if (window.llEvent) window.llEvent('generate_lead', (function () { var fvEl = qq.querySelector('input[name="form_variant"]'); var fv = fvEl ? fvEl.value : ''; if (!fvEl) return { form_id: 'quick_quote', form_variant: 'quote', page_path: location.pathname }; if (fv === 'quote_page') return { form_id: 'quote', form_variant: 'quote_page', page_path: location.pathname }; if (fv === 'verification_free_sample') return { form_id: 'sample_verification', form_variant: 'free_sample', page_path: location.pathname }; return { form_id: 'sample_verification', form_variant: 'verification', page_path: location.pathname }; })()); })
         .catch(qqMail);
     });
   }
