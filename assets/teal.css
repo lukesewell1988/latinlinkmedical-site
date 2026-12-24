@@ -105,3 +105,182 @@ button[type="submit"][aria-busy="true"]{opacity:.7;cursor:progress}
 .legal button.ck-link,.legal a[data-cookie-settings]{color:inherit}
 
 .legal a[href]{text-decoration:underline;text-underline-offset:.18em}
+
+/* ===== Visual & interaction polish pass, 18 Dec 2026 (preview only) =====
+   Layered on the approved Deep Teal Field system. Brand colours, fonts, copy and layout unchanged.
+   References: Flatiron Health / Benchling / Owkin / Veeva captures (depth on a colour field, pill CTAs,
+   quiet hairlines), Paper Shaders static mesh + grain (as pure CSS), transitions.dev menu/accordion motion,
+   hover.dev / Bencho button and press feedback. All motion disabled under prefers-reduced-motion. */
+:root{
+ --sp:cubic-bezier(.22,1,.36,1);
+ --elev-1:0 1px 2px rgba(7,50,60,.05),0 10px 24px -12px rgba(7,50,60,.16);
+ --elev-2:0 2px 4px rgba(7,50,60,.06),0 18px 36px -16px rgba(7,50,60,.22);
+ --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+[data-theme="dark"]{--elev-1:0 1px 2px rgba(0,0,0,.25),0 10px 24px -12px rgba(0,0,0,.55);--elev-2:0 2px 4px rgba(0,0,0,.3),0 18px 36px -16px rgba(0,0,0,.65)}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--elev-1:0 1px 2px rgba(0,0,0,.25),0 10px 24px -12px rgba(0,0,0,.55);--elev-2:0 2px 4px rgba(0,0,0,.3),0 18px 36px -16px rgba(0,0,0,.65)}}
+
+/* --- Hero atmosphere: darker mesh depth + fine architectural grid + grain. Only darkens #0A4552, so contrast never drops below the base (white 10.6:1, #B7DCE6 7.25:1). */
+.t2-hero,html body .phero{position:relative;isolation:isolate}
+.t2-hero>*,html body .phero>*{position:relative;z-index:1}
+.t2-hero:before,html body .phero:after{
+ content:""!important;display:block!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none;
+ height:auto!important;min-height:0!important;max-height:none!important;grid-column:auto!important;grid-row:auto!important;
+ background-color:transparent!important;background-repeat:no-repeat,no-repeat,no-repeat,repeat,repeat,repeat!important;
+ background-image:
+  radial-gradient(120% 90% at 100% 100%,rgba(4,26,31,.42) 0%,rgba(4,26,31,0) 58%),
+  radial-gradient(70% 60% at 0% 0%,rgba(7,50,60,.30) 0%,rgba(7,50,60,0) 60%),
+  radial-gradient(46% 70% at 80% 38%,rgba(23,111,132,.34) 0%,rgba(23,111,132,0) 70%),
+  linear-gradient(rgba(183,220,230,.055) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(183,220,230,.055) 1px,transparent 1px),
+  var(--grain)!important;
+ background-size:auto,auto,auto,72px 72px,72px 72px,160px 160px!important;
+ background-position:0 0,0 0,0 0,calc(50% - 36px) 0,calc(50% - 36px) 0,0 0!important}
+/* keep the inner-hero photograph above the atmosphere layer */
+html body .phero:before{z-index:1!important}
+/* the lighter pool sits behind the rings; keep it faint so ring labels stay >= 7:1 */
+@media (max-width:979px){.t2-hero:before,html body .phero:after{background-size:auto,auto,auto,56px 56px,56px 56px,160px 160px!important}}
+
+/* --- Typography rhythm */
+html body h1,html body h2,html body h3,html body .faq summary{text-wrap:balance}
+html body p,html body li,html body .lead,html body .sub,html body .fdesc,html body dd{text-wrap:pretty}
+html body h2{line-height:1.1!important;letter-spacing:-.028em!important}
+html body h3{letter-spacing:-.018em!important;line-height:1.28}
+html body .lead{line-height:1.55}
+html body .prose p,html body .prose li{line-height:1.65}
+html body .sec-h,html body .sec-h2{margin-bottom:clamp(40px,4.5vw,64px)}
+
+/* --- Buttons: spring easing, arrow nudge, soft sheen, press, shadow */
+html body .btn{position:relative;overflow:hidden;isolation:isolate;
+ transition:transform .35s var(--sp),box-shadow .35s var(--sp),background-color .25s,color .25s,border-color .25s!important}
+html body .btn .i{transition:transform .4s var(--sp)!important}
+html body .btn:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(105deg,transparent 35%,rgba(183,220,230,.55) 50%,transparent 65%);
+ transform:translateX(-120%);transition:transform .8s var(--sp)}
+html body .btn-p:after{background:linear-gradient(105deg,transparent 35%,rgba(10,69,82,.14) 50%,transparent 65%)}
+@media (hover:hover) and (pointer:fine){
+ html body .btn:hover{transform:translateY(-1px)!important;box-shadow:0 10px 22px -12px rgba(4,26,31,.55)!important}
+ html body .btn:hover .i{transform:translateX(4px)!important}
+ html body .btn:hover:after{transform:translateX(120%)}
+ html body .btn-o:hover{background:rgba(183,220,230,.12)!important}
+ html body .sec .btn-o:hover,html body .qp-aside .btn-o:hover,html body .form .btn-o:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)!important}
+}
+html body .btn:active{transform:translateY(0) scale(.975)!important;transition-duration:.08s!important}
+html body .hd .nav .btn:after{display:none}
+
+/* --- Cards and interactive rows: one elevation recipe */
+html body .pil,html body .who-i,html body .scard,html body .sct,html body .sg,html body .ins-card,html body .ins-feature,html body .dlcard,html body .rel a,html body .qp-card,html body .qp-steps li{
+ transition:transform .4s var(--sp),box-shadow .4s var(--sp),border-color .3s,background-color .3s}
+html body .scard,html body .sct,html body .ins-card,html body .sg{border-radius:14px}
+html body .rel a{border-radius:12px}
+@media (hover:hover) and (pointer:fine){
+ html body .pil:hover,html body .who-i:hover,html body .scard:hover,html body .sct:hover,html body .sg:hover,html body .ins-card:hover,html body .dlcard:hover,html body .rel a:hover{
+  transform:translateY(-3px)!important;box-shadow:var(--elev-2)!important;
+  border-color:color-mix(in srgb,#0B5568 38%,var(--line))!important;background-color:var(--surface)!important}
+ html body .qp-card:hover,html body .qp-steps li:hover{box-shadow:var(--elev-1);border-color:color-mix(in srgb,#0B5568 30%,var(--line))}
+ html body .sct:hover a .i,html body .rel a:hover .i{transform:translateX(4px)}
+}
+html body .sct a .i,html body .more-l .i,html body .latam-l .i{transition:transform .4s var(--sp)}
+html body .scard:hover .more-l .i{transform:translateX(4px)}
+/* static panels get a quiet resting lift so forms read as sheets */
+html body .qp-form,html body .form{box-shadow:var(--elev-1)!important}
+
+/* --- Rows: language rows and table rows */
+html body .lrow{transition:background-color .3s,border-color .3s}
+@media (hover:hover){html body .lrow:hover{background:color-mix(in srgb,var(--alt) 70%,transparent)}}
+html body .map tbody tr{transition:background-color .25s}
+@media (hover:hover){html body .map tbody tr:hover{background:color-mix(in srgb,var(--alt) 75%,transparent)}}
+html body .map th,html body .map td{padding:16px 20px 16px 0;vertical-align:top}
+html body .map thead th{letter-spacing:.04em;text-transform:uppercase;font-size:.8125rem!important}
+
+/* --- Client logo bar: optically even sizing */
+html body .lg-row li{height:52px}
+html body .lg-row img{max-height:34px;transition:opacity .35s var(--sp),filter .35s var(--sp)}
+@media (hover:hover){html body .lg-row li:hover img{filter:grayscale(0);opacity:1}}
+
+/* --- Forms */
+html body .field input:not([type=checkbox]):not([type=radio]),html body .field select,html body .field textarea{
+ transition:border-color .25s,box-shadow .3s var(--sp),background-color .25s}
+html body .field input:focus,html body .field select:focus,html body .field textarea:focus{
+ border-color:#0B5568!important;box-shadow:0 0 0 4px rgba(11,85,104,.16)!important;outline:none}
+html body .field label{letter-spacing:-.003em}
+html body .chips label{transition:border-color .25s,background-color .25s,box-shadow .3s var(--sp)}
+@media (hover:hover){html body .chips label:hover{box-shadow:0 1px 2px rgba(7,50,60,.08)}}
+[data-theme="dark"] .field input:focus,[data-theme="dark"] .field select:focus,[data-theme="dark"] .field textarea:focus{border-color:#B7DCE6!important;box-shadow:0 0 0 4px rgba(183,220,230,.22)!important}
+
+/* --- Focus rings, themed per surface */
+html body :focus-visible{outline:3px solid #0B5568;outline-offset:3px}
+html body .hd :focus-visible,html body .t2-hero :focus-visible,html body .phero :focus-visible,html body .ft :focus-visible,
+html body .contact :focus-visible,html body .pre-ft :focus-visible,html body .latam :focus-visible,html body .iso-l :focus-visible{outline-color:#B7DCE6!important}
+html body .phero .quickquote :focus-visible{outline-color:#0B5568!important}
+html body .hd .mega :focus-visible{outline-color:#0B5568!important}
+[data-theme="dark"] :focus-visible{outline-color:#B7DCE6}
+
+/* --- FAQ accordion */
+html body .faq details{transition:background-color .3s}
+html body .faq summary{transition:color .25s}
+html body .faq summary:after{transition:transform .4s var(--sp),background-color .25s}
+@media (hover:hover){html body .faq summary:hover:after{background-color:color-mix(in srgb,#B7DCE6 45%,var(--tint))}}
+html body .faq details[open] summary{color:var(--link)}
+@supports (interpolate-size:allow-keywords){
+ :root{interpolate-size:allow-keywords}
+ html body .faq details::details-content{block-size:0;overflow:clip;opacity:0;
+  transition:block-size .4s var(--sp),opacity .3s ease,content-visibility .4s allow-discrete}
+ html body .faq details[open]::details-content{block-size:auto;opacity:1}
+}
+
+/* --- Navigation: mega-menu and mobile drawer motion */
+html body .chev{transition:transform .35s var(--sp)}
+html body .mg-l{transition:background-color .25s,transform .35s var(--sp)}
+@media (min-width:980px){
+ html body .hd .mega{border-radius:14px!important;box-shadow:0 0 0 1px var(--line),0 24px 48px -20px rgba(4,26,31,.38)!important;transform-origin:top left}
+ html body .hd .mg-l{border-radius:10px;padding:10px 10px}
+ @media (hover:hover){html body .hd .mg-l:hover{transform:translateX(2px)}}
+ @media (prefers-reduced-motion:no-preference){
+  html body .hd .mega{display:grid!important;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-6px) scale(.985);
+   transition:opacity .2s ease,transform .32s var(--sp),visibility 0s linear .32s}
+  html body .hd .mega.open,html body .hd .has-mega:hover .mega,html body .hd .has-mega:focus-within .mega{opacity:1;visibility:visible;pointer-events:auto;transform:none;
+   transition:opacity .22s ease,transform .36s var(--sp),visibility 0s}
+  html body .hd .mega.open .mg-l,html body .hd .has-mega:hover .mega .mg-l,html body .hd .has-mega:focus-within .mega .mg-l{animation:ll-mg-in .42s var(--sp) both}
+  html body .hd .mega .mg-l:nth-child(2){animation-delay:.025s}html body .hd .mega .mg-l:nth-child(3){animation-delay:.05s}
+  html body .hd .mega .mg-l:nth-child(4){animation-delay:.075s}html body .hd .mega .mg-l:nth-child(5){animation-delay:.1s}
+  html body .hd .mega .mg-l:nth-child(n+6){animation-delay:.125s}
+ }
+}
+@keyframes ll-mg-in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (max-width:979px) and (prefers-reduced-motion:no-preference){
+ html:not(.no-js) body .hd .nav{display:block;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-10px);
+  transition:opacity .22s ease,transform .36s var(--sp),visibility 0s linear .36s}
+ html:not(.no-js) body .hd .nav.open{opacity:1;visibility:visible;pointer-events:auto;transform:none;
+  transition:opacity .24s ease,transform .4s var(--sp),visibility 0s}
+ html:not(.no-js) body .hd .nav.open .nav-l>li{animation:ll-mg-in .45s var(--sp) both}
+ html:not(.no-js) body .hd .nav.open .nav-l>li:nth-child(2){animation-delay:.04s}
+ html:not(.no-js) body .hd .nav.open .nav-l>li:nth-child(3){animation-delay:.08s}
+ html:not(.no-js) body .hd .nav.open .nav-l>li:nth-child(4){animation-delay:.12s}
+ html:not(.no-js) body .hd .nav.open .nav-l>li:nth-child(n+5){animation-delay:.16s}
+}
+
+/* --- Header settles with a soft shadow once scrolled */
+html body .hd{transition:box-shadow .35s var(--sp)}
+html body .hd.scrolled{box-shadow:0 10px 28px -18px rgba(4,26,31,.7)!important}
+
+/* --- Dark mode refinements */
+[data-theme="dark"] .lg-row li:hover img{filter:grayscale(1) invert(1);opacity:.95}
+
+/* --- Reduced motion: no movement, no sheen travel, instant menus */
+@media (prefers-reduced-motion:reduce){
+ html body .btn,html body .btn .i,html body .btn:after,html body .pil,html body .who-i,html body .scard,html body .sct,html body .sg,html body .ins-card,html body .rel a,html body .mg-l,html body .chev,html body .faq details::details-content{transition-duration:.001ms!important;animation:none!important}
+ html body .btn:hover,html body .btn:active,html body .btn:hover .i,html body .pil:hover,html body .who-i:hover,html body .scard:hover,html body .sct:hover,html body .sg:hover,html body .ins-card:hover,html body .rel a:hover,html body .dlcard:hover{transform:none!important}
+ html body .btn:after{display:none}
+}
+
+/* Dark mode text fix (18 Dec 2026): the Deep Teal dark palette redefined backgrounds but not text,
+   so body copy, headings and muted text stayed near-black on the dark teal canvas. Light text tokens restored. */
+[data-theme="dark"]{--ink:#E3EFF2;--soft:#D5E6EA;--mute:#B7DCE6;--head:#FFFFFF}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--ink:#E3EFF2;--soft:#D5E6EA;--mute:#B7DCE6;--head:#FFFFFF}}
+[data-theme="dark"] .field input,[data-theme="dark"] .field select,[data-theme="dark"] .field textarea{color:var(--ink)}
+/* The client strip stays white in dark mode, so keep its labels dark. */
+[data-theme="dark"] .logos .lg-h,[data-theme="dark"] .logos .members{color:#55666A!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .logos .lg-h,:root:not([data-theme]) .logos .members{color:#55666A!important}}
+/* LatAm panel is always deep teal: its country labels and link were dark-on-teal in both modes. */
+html body .latam .rg-c,html body .latam .latam-l{color:#B7DCE6}
+html body .latam .latam-l:hover{color:#fff}
