@@ -60,6 +60,12 @@
 html[data-theme="dark"] .qp-note{background:rgba(183,220,230,.08)}
 html[data-theme="dark"] .qp-steps li::before,html[data-theme="dark"] .qp-note .i{color:#B7DCE6}
 html[data-theme="light"] .qp-steps li::before,html[data-theme="light"] .qp-note .i{color:#0B5568}
+.qp-hero{display:block!important;min-height:0!important;padding-top:clamp(24px,3vw,40px)!important;padding-bottom:clamp(24px,3vw,36px)!important}
+.qp-hero:before{display:none!important}
+.qp-hero .wrap{padding-bottom:0!important;align-self:start}
+.qp-hero h1{font-size:clamp(2rem,1.3rem + 2vw,3.1rem)!important;max-width:22ch!important;margin-bottom:12px}
+.qp-hero .sub{margin-bottom:0}
+#quote-request{padding-top:clamp(24px,3vw,40px)}
 </style>
 </head>
 <body>
@@ -80,19 +86,18 @@ html[data-theme="light"] .qp-steps li::before,html[data-theme="light"] .qp-note 
      <div class="mega" id="mega-markets"><ul class="mg-grid"><li><a class="mg-l" href="../brazil-medical-translation/"><span><b>Brazil (ANVISA)</b></span></a></li><li><a class="mg-l" href="../mexico-medical-translation/"><span><b>Mexico (COFEPRIS)</b></span></a></li><li><a class="mg-l" href="../argentina-medical-translation/"><span><b>Argentina (ANMAT)</b></span></a></li><li><a class="mg-l" href="../colombia-medical-translation/"><span><b>Colombia (INVIMA)</b></span></a></li><li><a class="mg-l" href="../chile-medical-translation/"><span><b>Chile (ISP)</b></span></a></li><li><a class="mg-l" href="../peru-medical-translation/"><span><b>Peru (DIGEMID)</b></span></a></li></ul></div></li>
     <li><a href="../quality-compliance/">Quality</a></li>
     <li><a href="../insights/">Insights</a></li>
-    <li><a href="../about/">About</a></li><li><a href="../how-we-use-ai/">How we use AI</a></li>
+    <li><a href="../about/">About</a></li>
    </ul>
-   <a class="btn btn-p btn-sm" href="../ai-translation-verification/">Send a sample for verification</a>
+   <a class="btn btn-p btn-sm" href="../quote/">Get a quote</a>
   </nav>
  </div>
 </header>
 <main id="main">
 <article>
-<section class="phero"><div class="wrap">
+<section class="phero qp-hero"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><span aria-current="page">Request a quote</span></li></ol></nav>
 <h1 id="ph-h">Request a quote for full translation</h1>
-<p class="sub">Tell us about your regulated documents and we reply with scope, languages and a delivery date. Free, no obligation. We work directly with pharma, biotech, CRO and medtech teams on clinical, scientific, medical, technical and pharmaceutical content.</p>
-<p class="cta-row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><a class="btn btn-p" href="#quote-request">Go to the quote form</a> <a class="btn btn-o" href="../free-sample/">Send a sample for verification</a></p>
+<p class="sub">Tell us what you need translated and we reply with scope, languages and a delivery date. Free, no obligation.</p>
 </div></section>
 
 <section class="sec" id="quote-request" aria-labelledby="qr-h"><div class="wrap qp-grid">
@@ -107,12 +112,12 @@ html[data-theme="light"] .qp-steps li::before,html[data-theme="light"] .qp-note 
     <input type="hidden" name="page" value="">
     <p aria-hidden="true" class="hp"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
     <div class="fgrid">
-      <div class="field"><label for="qr-name">Name</label><input id="qr-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="qr-name">Name <span class="opt">(optional)</span></label><input id="qr-name" name="name" type="text" autocomplete="name"></div>
       <div class="field"><label for="qr-email">Work email</label><input id="qr-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
-      <div class="field full"><label for="qr-company">Company</label><input id="qr-company" name="company" type="text" autocomplete="organization" required></div>
+      <div class="field full"><label for="qr-company">Company <span class="opt">(optional)</span></label><input id="qr-company" name="company" type="text" autocomplete="organization"></div>
       <div class="field"><label for="qr-doc">Document type</label>
         <select id="qr-doc" name="doctype" required><option value="">Select…</option><option>Informed consent form (ICF) or patient information</option><option>Clinical trial protocol or amendment</option><option>Investigator's Brochure (IB)</option><option>Clinical study report (CSR)</option><option>Patient-reported outcomes, questionnaires or COAs</option><option>SmPC, PIL or product labelling</option><option>Regulatory submission or CTD/eCTD text</option><option>Pharmacovigilance or safety report</option><option>IFU or medical device labelling</option><option>Medical device technical documentation</option><option>Scientific paper or publication</option><option>Medical communications or marketing material</option><option>Other / not sure</option></select></div>
-      <div class="field"><label for="qr-src">Source language</label><input id="qr-src" name="source_language" type="text" placeholder="For example English" required></div>
+      <div class="field"><label for="qr-src">Source language <span class="opt">(optional)</span></label><input id="qr-src" name="source_language" type="text" placeholder="For example English"></div>
       <fieldset class="field full"><legend>Target languages <span class="opt">(choose any)</span></legend>
         <div class="chips">
           <label><input type="checkbox" name="languages" value="Spanish (Spain)"> Spanish (Spain)</label>
@@ -124,19 +129,20 @@ html[data-theme="light"] .qp-steps li::before,html[data-theme="light"] .qp-note 
           <label><input type="checkbox" name="languages" value="Other European or Asian"> Other European or Asian</label>
         </div>
       </fieldset>
-      <div class="field full"><label for="qr-pairs">Language pair(s) or markets <span class="opt">(optional)</span></label><input id="qr-pairs" name="language_pairs" type="text" placeholder="For example English to Spanish (Mexico) and Brazilian Portuguese" aria-describedby="qr-pairs-h"><p class="fnote" id="qr-pairs-h" style="margin:6px 0 0">Add any language not listed above, or the country variant you need.</p></div>
-      <div class="field"><label for="qr-size">Approximate word count or number of files</label><input id="qr-size" name="size" type="text" placeholder="For example 12,000 words or 4 files" required></div>
-      <div class="field"><label for="qr-need">Deadline need</label>
-        <select id="qr-need" name="deadline_need" required><option value="">Select…</option><option>Urgent: within a few days</option><option>Within 1 to 2 weeks</option><option>Within a month</option><option>Flexible, to be agreed</option><option>Not sure yet</option></select></div>
+      <div class="field full"><label for="qr-pairs">Languages or countries</label><input id="qr-pairs" name="language_pairs" type="text" placeholder="For example English to Spanish (Mexico) and Brazilian Portuguese" required aria-describedby="qr-pairs-h"><p class="fnote" id="qr-pairs-h" style="margin:6px 0 0">Add any language not listed above, or the country variant you need.</p></div>
+      <div class="field"><label for="qr-size">Approximate word count or number of files <span class="opt">(optional)</span></label><input id="qr-size" name="size" type="text" placeholder="For example 12,000 words or 4 files"></div>
+      <div class="field"><label for="qr-need">Deadline <span class="opt">(optional)</span></label>
+        <select id="qr-need" name="deadline_need"><option value="">Select…</option><option>Urgent: within a few days</option><option>Within 1 to 2 weeks</option><option>Within a month</option><option>Flexible, to be agreed</option><option>Not sure yet</option></select></div>
       <div class="field"><label for="qr-date">Target delivery date <span class="opt">(optional)</span></label><input id="qr-date" name="deadline" type="date"></div>
       <div class="field"><label for="qr-ctx">Regulatory context <span class="opt">(optional)</span></label>
         <select id="qr-ctx" name="regulatory_context"><option value="">Select…</option><option>EU (EMA, MDR, IVDR)</option><option>UK (MHRA)</option><option>US (FDA)</option><option>Brazil (ANVISA)</option><option>Mexico (COFEPRIS)</option><option>Other Latin America</option><option>Several regions</option><option>Not sure</option></select></div>
+      <div class="field full"><label for="qr-link">Secure link to your files <span class="opt">(optional)</span></label><input id="qr-link" name="file_link" type="url" placeholder="https://"></div>
       <div class="field full"><label for="qr-msg">Notes <span class="opt">(optional)</span></label><textarea id="qr-msg" name="message" rows="4" placeholder="Therapeutic area, file formats, glossaries or reference material, back-translation, anything else we should know"></textarea></div>
     </div>
-    <div class="qp-note"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg><p><b>Files:</b> there is no upload on this form. After first contact, you can send files by email to <a href="mailto:projects@latinlink.com">projects@latinlink.com</a>, or we arrange a secure way to share them.</p></div>
-    <p class="consent">We use these details only to reply to your request. See our <a href="../privacy/">privacy notice</a>. Confidential files are not accepted on this form.</p>
+    <div class="qp-note"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg><p>Please don't include confidential information. We'll send you a secure upload link.</p></div>
+    <p class="consent">We use these details only to reply to your request. See our <a href="../privacy/">privacy notice</a>.</p>
     <button class="btn btn-p" type="submit">Request my quote</button>
-    <p class="fnote" id="qq-note">Please do not attach files here. We will reply from projects@latinlink.com with a secure way to send them. If the form cannot be sent, your email app opens a message to that address instead.</p>
+    <p class="fnote" id="qq-note">If the form cannot be sent, your email app opens a message to projects@latinlink.com instead.</p>
     <p aria-live="polite" class="status" id="qq-status" role="status"></p>
   </form>
   </div>

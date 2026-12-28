@@ -75,7 +75,7 @@ def main():
 """ + review("Latin American trial document") + """
 <h2>One project team</h2>
 <p>A programme that recruits in three countries should not be three unrelated vendors. Latin Link assigns the native linguists, keeps one glossary per country, and has the project manager reconcile terms that must match across the protocol and the consent form. Back-translation and reconciliation, when you ask for them, follow the approach in <a href="../insights/back-translation-reconciliation-patient-facing-clinical-materials/">back-translation for patient-facing materials</a>.</p>
-<p class="note-flag">Needs linguist input before this page is treated as final: six terminology examples per country, and a checked date on each regulator pathway.</p>
+
 """,
         [
             ("Is Latin American Spanish one language for a multi-country study?", "No. The target country is chosen first. Mexico, Argentina and Colombia are not given one shared consent form unless you have explicitly asked for a neutral version and the text is not patient-facing."),
@@ -112,7 +112,7 @@ def main():
          "Spanish is not one language across Latin America. Every document is translated in full by a native medical linguist for the country where you are filing or recruiting, then independently reviewed, in a workflow aligned with ISO 17100.",
          """
 <h2>The countries with their own pages</h2>
-<p>Mexico, Argentina, Colombia, Chile and Peru each have a market page because those authorities are already part of the work Latin Link describes: COFEPRIS, ANMAT, INVIMA, ISP and DIGEMID. Brazil is not on this page. Brazil is <a href="../brazilian-portuguese-clinical-translation/">Brazilian Portuguese</a>. Ecuador, Paraguay and Uruguay are mentioned here only. They do not have their own URLs until there is a real brief and a linguist who can supply country-specific examples. Publishing an empty country page would repeat the thin pages this site is trying not to recreate.</p>
+<p>Mexico, Argentina, Colombia, Chile and Peru each have their own market page, covering submissions to COFEPRIS, ANMAT, INVIMA, ISP and DIGEMID. Brazil is not on this page. Brazil is <a href="../brazilian-portuguese-clinical-translation/">Brazilian Portuguese</a>. We also localise for Ecuador, Paraguay, Uruguay and the other Spanish-speaking markets in the region.</p>
 <h2>What changes between countries</h2>
 <p>The change is not a swapped greeting. Patient-facing text, especially consent, has to read as the Spanish of that country. Professional documents can sit closer together, and some sponsors ask for one regional Spanish for investigator-only materials. That request is explicit. It is not the default for a consent form. Country glossaries are kept separate so a term locked for Mexico is not silently reused in Argentina.</p>
 <p>Each country page links back here. This page links onward to <a href="../clinical-trial-translation-latin-america/">clinical trial translation for Latin America</a> when the job is a study, and to <a href="../regulatory-translation-latin-america/">regulatory translation</a> when the job is a dossier or a label. Those are different searches and different documents.</p>
@@ -132,8 +132,8 @@ def main():
          "Brazilian Portuguese clinical and medical translation",
          "Brazilian reviewers and patients read Brazilian Portuguese, not European Portuguese and not a word-for-word English consent form. Every document is translated in full by a native medical linguist with a clinical background and at least five years' specialist experience, then independently reviewed, in a workflow aligned with ISO 17100.",
          """
-<h2>The language page, not the market page</h2>
-<p>This page is about the language: readability, the difference from European Portuguese, and the documents patients and investigators actually read. The market page, <a href="../brazil-medical-translation/">medical translation for Brazil</a>, is where ANVISA and the ethics pathway are discussed. They link to each other so a reader searching for the language and a reader searching for the authority do not land on the same thin text.</p>
+<h2>Brazilian Portuguese for clinical teams</h2>
+<p>This page is about the language: readability, the difference from European Portuguese, and the documents patients and investigators actually read. For ANVISA submissions and the ethics pathway in Brazil, see <a href="../brazil-medical-translation/">medical translation for Brazil</a>.</p>
 <h2>Documents</h2>
 <p>Protocols, Investigator's Brochures, consent forms (often called TCLE in Brazilian materials), questionnaires and safety narratives are the usual set. The consent form has to be plain enough for a patient. A literal rendering of an English legal paragraph fails that test even when every word is Portuguese. The linguist writes Brazilian Portuguese. A second linguist reads it against the source so meaning is not traded away for fluency.</p>
 <h2>Sworn translation</h2>
@@ -148,7 +148,7 @@ def main():
 <p>The site's volume of English is large: more than 12 million English words a year. Source languages include Spanish, Portuguese, French, Italian and other European and Asian languages as the project needs. The linguist translates only into English and only in a field they know. A second linguist reviews against the source. Journal manuscripts are also described on <a href="../medical-communications-translation/">publication translation</a>. We do not promise that a journal will accept a paper.</p>
 <h2>Which English</h2>
 <p>UK, US and international English are different style choices. The choice is set at kickoff from your guide or from the journal or authority you are filing to. We do not assume one global English. If you have no guide, we ask before the translation starts rather than guessing in the file.</p>
-<p class="note-flag">Needs confirmation: the default when a client does not specify UK or US English.</p>
+
 """),
         ("french-medical-translation/", "French Medical Translation for Life Sciences",
          "French medical and clinical translation by native linguists with clinical backgrounds, for trial, regulatory and device documents, independently reviewed.",
@@ -158,7 +158,7 @@ def main():
 <h2>Where French is asked for</h2>
 <p>France, Belgium, Switzerland and Canada come up on live projects, and they are not automatically the same French. The variety is named in the brief. Device IFUs, trial documents and regulatory text can all need French alongside Spanish and Portuguese in one programme. One project manager holds the languages so the glossary matches.</p>
 <p>We do not describe a French authority process on this page beyond the general point that national language rules differ and must be confirmed for the market. A sentence that named a specific agency procedure would need a check against that agency's own text and a confirmation that the work is in scope.</p>
-<p class="note-flag">Needs confirmation before any ANSM or Canadian French regulatory procedure is described as a Latin Link service.</p>
+
 """),
         ("italian-medical-translation/", "Italian Medical Translation for Life Sciences",
          "Italian medical and clinical translation by native linguists with clinical backgrounds, for trial, regulatory and device documents, independently reviewed.",
@@ -166,8 +166,8 @@ def main():
          "Italian medical and clinical documents are translated in full by a native Italian medical linguist with a clinical background and at least five years' specialist experience, then independently reviewed, in a workflow aligned with ISO 17100.",
          """
 <h2>Italian as part of a multi-language file</h2>
-<p>Italian often travels with French, Spanish and Portuguese in a European IFU or a trial set. The linguist is native and works only into Italian, in a field they know. The second review is against the source, not a bilingual polish with no source check. National language expectations for a device or a trial are confirmed for Italy before the language list is locked. This page does not set out an agency filing recipe.</p>
-<p class="note-flag">Needs confirmation before any AIFA or ethics-committee procedure is described as part of the service.</p>
+<p>Italian often travels with French, Spanish and Portuguese in a European IFU or a trial set. The linguist is native and works only into Italian, in a field they know. The second review is against the source, not a bilingual polish with no source check. National language expectations for a device or a trial are confirmed for Italy before the language list is locked.</p>
+
 """),
         ("european-asian-medical-translation/", "European & Asian Medical Translation",
          "European and Asian languages for medical and clinical translation, run by one project team with the same translation and independent review workflow.",
@@ -201,23 +201,23 @@ def main():
          [("Do you translate consent forms for Brazilian patients?", "Yes. They are written in Brazilian Portuguese so a patient can read them, then reviewed against the source."),
           ("Is this the same as European Portuguese?", "No. The teams are separate. See the Portuguese language page for the distinction.")]),
         ("mexico-medical-translation/", "Mexico", "COFEPRIS", "Mexican Spanish",
-         "Mexican Spanish is not the Spanish of Spain. Consent forms and site materials that keep Iberian phrasing read as foreign to patients and are a known reason files are queried. The linguist is native in Mexican Spanish. Confirm COFEPRIS language expectations for your filing with your regulatory team. This page does not reproduce a filing checklist.",
+         "Mexican Spanish is not the Spanish of Spain. Consent forms and site materials that keep Iberian phrasing read as foreign to patients and are a known reason files are queried. The linguist is native in Mexican Spanish. Confirm COFEPRIS language expectations for your filing with your regulatory team.",
          [("Will you reuse a Spanish (Spain) consent form?", "Not for patient-facing text. A country review is the default."),
-          ("Which authority is named here?", "COFEPRIS. Ethics and biosafety committees may also be in scope. Confirm that list for your protocol.")]),
+          ("Which authority reviews submissions in Mexico?", "COFEPRIS. Ethics and biosafety committees may also be in scope. Confirm that list for your protocol.")]),
         ("argentina-medical-translation/", "Argentina", "ANMAT", "Argentine Spanish",
-         "Argentine Spanish, including the Spanish of the River Plate, is its own target. Voseo is common in everyday speech. A consent form does not take voseo automatically. The linguist and the sponsor decide for that document. ANMAT is the authority named for product and trial work. Confirm the current clinical rules with your regulatory team rather than treating this page as the rule.",
+         "Argentine Spanish, including the Spanish of the River Plate, is its own target. Voseo is common in everyday speech. A consent form does not take voseo automatically. The linguist and the sponsor decide for that document. ANMAT is the authority for product and trial work. Confirm the current clinical rules with your regulatory team.",
          [("Do consent forms use voseo?", "Only when that choice is made for the document. It is not a blanket house style."),
-          ("Who is the authority named here?", "ANMAT. Institutional ethics committees are part of many trials. Confirm the pathway for yours.")]),
+          ("Which authority reviews submissions in Argentina?", "ANMAT. Institutional ethics committees are part of many trials. Confirm the pathway for yours.")]),
         ("colombia-medical-translation/", "Colombia", "INVIMA", "Colombian Spanish",
-         "Colombian Spanish is the target for patient materials and for files read in Colombia. INVIMA is the authority named on Latin Link's regulatory work for this market. Neighbouring varieties are not substituted in to save a day. Confirm current language expectations with your regulatory team. Terminology examples that only a Colombian linguist should sign are not invented on this page.",
+         "Colombian Spanish is the target for patient materials and for files read in Colombia. INVIMA reviews health submissions in Colombia. Neighbouring varieties are not substituted in to save a day. Confirm current language expectations with your regulatory team. Terminology examples that only a Colombian linguist should sign are not invented on this page.",
          [("Is Colombian Spanish the same as Mexican Spanish?", "No. The assignment is country-specific."),
           ("Where are term examples?", "They will be added when a native linguist has approved them for publication. They are not filled with guesses.")]),
         ("chile-medical-translation/", "Chile", "ISP", "Chilean Spanish",
-         "Chilean Spanish is its own target for consent forms and for files the Instituto de Salud Pública and ethics committees will read. Confirm the current language rule with your regulatory team. The page names ISP because that is the authority already cited in Latin Link's market list. It does not invent Chilean term pairs.",
+         "Chilean Spanish is its own target for consent forms and for files the Instituto de Salud Pública and ethics committees will read. Confirm the current language rule with your regulatory team. It does not invent Chilean term pairs.",
          [("Which authority is named?", "ISP, Chile. Ethics committees are often involved. Confirm them for your study."),
           ("Can a regional Spanish be used?", "Only if you ask for it and the document is not patient-facing consent.")]),
         ("peru-medical-translation/", "Peru", "DIGEMID", "Peruvian Spanish",
-         "Peruvian Spanish is the target when the site or the filing is in Peru. DIGEMID is the authority named for this market. Confirm current submission language with your regulatory team. As with the other country pages, terminology examples wait for a native linguist rather than being copied from a neighbour.",
+         "Peruvian Spanish is the target when the site or the filing is in Peru. DIGEMID reviews submissions in Peru. Confirm current submission language with your regulatory team. As with the other country pages, terminology examples wait for a native linguist rather than being copied from a neighbour.",
          [("Is Peruvian Spanish covered by the Colombia page?", "No. Peru has its own page because the authority and the variety are not Colombia's."),
           ("How do I commission the work?", "Email projects@latinlink.com with the country list and the document types.")]),
     ]
@@ -228,7 +228,7 @@ def main():
 <p>Medical and clinical translation for {name} means {lang} for the documents patients, sites and reviewers in {name} will read, with {reg} in view when the file is a submission. Every document is translated in full by a native medical linguist with a clinical background and at least five years' specialist experience, then independently reviewed by a second linguist, in a workflow aligned with ISO 17100.</p>
 <p>{note}</p>
 <h2>Documents sponsors usually send</h2>
-<p>The set is familiar, and the language requirement on each row should be confirmed for your product or protocol. We will not print a requirement we have not checked against {reg}'s own text.</p>
+<p>The set is familiar, and the language requirement on each row should be confirmed for your product or protocol. Confirm the current requirement for each document with your regulatory team before filing.</p>
 <ul>
 <li>Protocol and amendments. Confirm the language {reg} and the ethics body expect.</li>
 <li>Investigator's Brochure. Usually the investigator's language. Confirm.</li>
@@ -238,10 +238,10 @@ def main():
 <li>Safety narratives and periodic reports when they are part of the same programme. Confirm which authority reads them.</li>
 </ul>
 <h2>Patient-facing text in {name}</h2>
-<p>Consent forms in {name} are read by patients, not by translators. The {lang} has to be direct. A sentence that is faithful and unreadable fails the reader. The linguist is responsible for that balance. The reviewer checks that fluency has not changed the dose, the visit, the risk or the alternative. Examples of local terms, six or more, will be added only after a native linguist for {name} has approved them. Until then this page does not pretend to be a glossary.</p>
+<p>Consent forms in {name} are read by patients, not by translators. The {lang} has to be direct. A sentence that is faithful and unreadable fails the reader. The linguist is responsible for that balance. The reviewer checks that fluency has not changed the dose, the visit, the risk or the alternative. Examples of local terms, six or more, will be added only after a native linguist for {name} has approved them. </p>
 <h2>How a {name} project is staffed</h2>
 <p>The project manager confirms the country, the documents and the deadline. A native {lang} medical linguist translates. A second linguist reviews against the source. The glossary for {name} is not the glossary for a neighbouring country. If the same study also runs elsewhere, the other countries are separate assignments under the same project manager. See <a href="../clinical-trial-translation-latin-america/">clinical trial translation for Latin America</a> and <a href="../regulatory-translation-latin-america/">regulatory translation for Latin America</a>.</p>
-{"<h2>Sworn translation for Brazil</h2><p>Tradução juramentada is offered for Brazil, separate from professional translation. QRD-structured product information, eCTD text and EDQM standard terms can be named when a European file travels with the Brazil dossier. They are not ANVISA's format. Terminology examples wait for a Brazilian linguist. This page does not cite resolution numbers.</p>" if name == "Brazil" else f'<p class="note-flag">Needs confirmation before this {name} page is treated as final: a checked date and a link to {reg}&apos;s own language rule, plus six terminology examples from a native linguist.</p>'}
+{"<h2>Sworn translation for Brazil</h2><p>Tradução juramentada is offered for Brazil, separate from professional translation. QRD-structured product information, eCTD text and EDQM standard terms can be named when a European file travels with the Brazil dossier. They are not ANVISA's format. Terminology examples wait for a Brazilian linguist.</p>" if name == "Brazil" else f''}
 """ + review(f"{name} document")
         rel = [
             ("latin-american-spanish-medical-translation/" if name != "Brazil" else "brazilian-portuguese-clinical-translation/", "Language page"),
@@ -256,7 +256,7 @@ def main():
             T(f"Medical Translation for {name} ({reg})"),
             f"Medical and clinical translation for {name}: {reg} submissions and patient materials in {lang}, translated in full and independently reviewed.",
             f"Medical and clinical translation for {name}",
-            f"Every medical and clinical document for {name} is translated in full into {lang} by a native medical linguist with a clinical background and at least five years' specialist experience, then independently reviewed, in a workflow aligned with ISO 17100. {reg} is the authority named for this market.",
+            f"Every medical and clinical document for {name} is translated in full into {lang} by a native medical linguist with a clinical background and at least five years' specialist experience, then independently reviewed, in a workflow aligned with ISO 17100. {reg} reviews submissions in {name}.",
             body,
             extra_faq + [
                 ("Are rates listed?", "No. Quotes depend on the files, the language and the deadline."),
@@ -278,7 +278,7 @@ def main():
 <p>Summaries of product characteristics, patient leaflets, package inserts, labelling and packaging text are the core. They must match each other. A term locked in the leaflet and a different term on the carton is a finding waiting to happen. Latin Link keeps one glossary for the product so the translator and the reviewer are looking at the same list.</p>
 <p>European product information includes QRD-structured headings, eCTD submission text and EDQM standard terms. We do not publish a template version and we do not claim to publish the eCTD sequence.</p>
 <h2>Safety documents</h2>
-<p>Periodic safety reports, adverse-event narratives and case reports are already part of Latin Link's regulatory work, described on <a href="../regulatory-translation-latin-america/">regulatory translation for Latin America</a> when the market is in that region. This page is the industry page. It does not repeat that regulator table. If the safety document is for Europe or for a Latin American authority, say which, and the linguist is chosen for that language.</p>
+<p>Periodic safety reports, adverse-event narratives and case reports are already part of Latin Link's regulatory work, described on <a href="../regulatory-translation-latin-america/">regulatory translation for Latin America</a> when the market is in that region. If the safety document is for Europe or for a Latin American authority, say which, and the linguist is chosen for that language.</p>
 <h2>Clinical materials and education</h2>
 <p>Protocols and consent forms belong on <a href="../clinical-trial-translation/">clinical trial translation</a>. Original medical writing is offered on <a href="../medical-communications-translation/">medical writing</a>.</p>
 """ + review("pharmaceutical document"),
@@ -301,8 +301,8 @@ def main():
 <h2>Who the work is for</h2>
 <p>The homepage already names the groups: biotech sponsors, diagnostics companies, research sites, regulatory consultancies and publishers. This page is theirs. A diagnostic label is not a clinical protocol, and a research method is not a patient leaflet, but the rule is the same. The linguist stays inside a field they know. Scientific translators hold a master's degree or a PhD. That requirement is already stated in the site summary, not a new claim.</p>
 <h2>Documents</h2>
-<p>Research protocols, laboratory and assay descriptions, IVD labelling and instructions for use, and ethics or grant submissions when you ask for them. Device IFUs that are also diagnostics are linked to <a href="../ifu-translation/">IFU translation</a> so this page does not try to own the IFU search. Therapy areas follow the list already published: oncology, cardiology, neurology and the others on the homepage. We do not add areas that are not already part of the work.</p>
-<p class="note-flag">Needs confirmation: whether grant and ethics submissions for research institutions are in scope, or only sponsor and manufacturer documents.</p>
+<p>Research protocols, laboratory and assay descriptions, IVD labelling and instructions for use, and ethics or grant submissions when you ask for them. For device and diagnostic IFUs, see <a href="../ifu-translation/">IFU translation</a>. Therapy areas include oncology, cardiology, neurology and the others on the homepage.</p>
+
 <h2>Tools</h2>
 <p>Translation memories and glossaries are kept in the CAT tools the site already names, Trados and memoQ, or in the tool you require. The point of the memory is consistency between an assay description and the label that cites it.</p>
 """ + review("life sciences document"),
@@ -337,13 +337,13 @@ def main():
         ("MTPE", "Machine translation post-editing. Offered when you ask for it. It is not the default for patient-facing consent."),
         ("CAT", "Computer-assisted translation tool."),
         ("TM", "Translation memory."),
-        ("ISO 17100", "The international standard for translation services. Latin Link's workflow is aligned with it. The site does not say certified."),
+        ("ISO 17100", "The international standard for translation services. Latin Link's workflow is aligned with ISO 17100 / ISO 18587 principles. The site does not say certified."),
         ("NDA", "Non-disclosure agreement. Latin Link will work under yours."),
         ("ANVISA", "Brazil's health authority."),
         ("COFEPRIS", "Mexico's health authority."),
         ("INVIMA", "Colombia's health authority."),
         ("ANMAT", "Argentina's health authority."),
-        ("ISP", "Chile's public health institute, the authority named for Chile on this site."),
+        ("ISP", "Chile's public health institute, the authority that reviews submissions in Chile."),
         ("DIGEMID", "Peru's medicines authority."),
         ("AEMPS", "Spain's medicines agency."),
         ("MDR", "EU Medical Device Regulation 2017/745."),
@@ -425,7 +425,7 @@ def patch_existing():
             1,
         )
     strip = '''<section class="sec" id="languages-home" aria-labelledby="lang-home-h"><div class="wrap"><h2 id="lang-home-h">Medical and clinical languages</h2><p class="lead">Spanish and Portuguese medical translation, into English, and the other languages a clinical or device file needs.</p><ul class="where">''' + "".join(f'<li><a href="{h}">{html.escape(l)}</a></li>' for h, l in NAV_LANGS) + '''</ul></div></section>
-<section class="sec" id="markets-home" aria-labelledby="mkt-home-h"><div class="wrap"><h2 id="mkt-home-h">Latin America by country</h2><p>Medical and clinical translation for the markets whose authorities are already named in our work.</p><ul class="where">''' + "".join(f'<li><a href="{h}">{html.escape(l)}</a></li>' for h, l in NAV_MARKETS) + '''</ul></div></section>'''
+<section class="sec" id="markets-home" aria-labelledby="mkt-home-h"><div class="wrap"><h2 id="mkt-home-h">Latin America by country</h2><p>Medical and clinical translation for Latin American markets we support.</p><ul class="where">''' + "".join(f'<li><a href="{h}">{html.escape(l)}</a></li>' for h, l in NAV_MARKETS) + '''</ul></div></section>'''
     if 'id="languages-home"' not in t:
         t = t.replace('<section class="contact" id="quote"', strip + '\n<section class="contact" id="quote"', 1)
     # og titles
